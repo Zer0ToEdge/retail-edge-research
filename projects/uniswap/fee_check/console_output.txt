@@ -1,0 +1,120 @@
+==========================================================================================
+PART A: V2 CROSS-CHECK
+==========================================================================================
+v2 pool: 702fff16-4bfa-4c1f-8c02-e0ea0f5ecde6 (uniswap-v2, USDC-WETH, Ethereum, 0.30%)
+v3 pool: 665dc8bc-c79d-4800-97f7-304bf368e547 (uniswap-v3, USDC-WETH, Ethereum, 0.05%)
+Common window: 2022-03-27 to 2026-08-18, 1465 days with both values
+
+apyBase in % p.a. (ratio: daily quotients):
+      v3_0.05%  v2_0.30%  v3/v2
+mean     31.45      9.32   4.34
+25%      14.33      4.07   2.54
+50%      24.43      6.57   3.58
+75%      40.94     10.73   5.27
+min       1.49      0.14   0.31
+max     471.84    275.82  54.02
+
+Median of daily quotients v3/v2: 3.58
+Ratio of the means:              3.37
+
+Quarterly medians (stability of the ratio):
+              v3     v2  ratio
+timestamp                     
+2022Q1     46.34  10.44   3.90
+2022Q2     42.62  12.13   3.31
+2022Q3     37.65  11.88   3.14
+2022Q4     33.60   4.76   6.63
+2023Q1     41.68   6.59   5.97
+2023Q2     19.41   4.93   3.90
+2023Q3     13.53   3.84   3.30
+2023Q4     23.42   6.25   4.04
+2024Q1     29.96   8.53   3.52
+2024Q2     28.05   7.55   4.08
+2024Q3     18.79   5.60   3.25
+2024Q4     25.48   7.66   3.35
+2025Q1     34.94  11.28   3.18
+2025Q2     21.53   9.72   2.14
+2025Q3     15.13   6.25   2.44
+2025Q4     12.57   6.58   1.92
+2026Q1     34.76   5.82   6.19
+2026Q2     13.05   3.43   3.32
+2026Q3     12.88   2.43   5.26
+
+A.4: v2 rate aligned to exactly the days of the v3 file (62 days without a v2 value filled with the previous value).
+
+--- uniswap_lp_backtest.py with v3 rate (reference, must give +179.7%) ---
+Loading pool history (DefiLlama) ...
+Loading ETHUSDT price history ...
+Common period: 2022-03-27 to 2026-07-31 (1560 days)
+
+==========================================================================================
+FULL-RANGE LP POSITION vs. HOLDING (50% ETH / 50% USDC)
+==========================================================================================
+              portfolio  n_days  n_years  total_return      cagr  annualized_vol  sharpe_like  max_drawdown
+LP_position (fees + IL)    1559     4.27      1.797208  0.272509        0.342737     0.699011     -0.409099
+     Hold_50_50 (no LP)    1559     4.27     -0.217415 -0.055817        0.283067    -0.207705     -0.401617
+
+For context: cumulative IL at the end: -3.94%, cumulative fee growth (isolated): +271.23%
+
+Details: lp_backtest_stats.csv
+Equity curves: lp_backtest_equity_curves.csv
+
+--- uniswap_lp_backtest.py with v2 rate ---
+Loading pool history (DefiLlama) ...
+Loading ETHUSDT price history ...
+Common period: 2022-03-27 to 2026-07-31 (1560 days)
+
+==========================================================================================
+FULL-RANGE LP POSITION vs. HOLDING (50% ETH / 50% USDC)
+==========================================================================================
+              portfolio  n_days  n_years  total_return      cagr  annualized_vol  sharpe_like  max_drawdown
+LP_position (fees + IL)    1559     4.27      0.106276  0.023945        0.343407     0.064918     -0.445068
+     Hold_50_50 (no LP)    1559     4.27     -0.217415 -0.055817        0.283067    -0.207705     -0.401617
+
+For context: cumulative IL at the end: -3.94%, cumulative fee growth (isolated): +46.93%
+
+Details: lp_backtest_stats.csv
+Equity curves: lp_backtest_equity_curves.csv
+
+==========================================================================================
+PART B: BRACKETING THE EFFICIENCY FACTOR
+==========================================================================================
+Formula check: E(P=1, Pa=1/2, Pb=2) = 3.4142 (expected 3.414)
+Full-range limit: E(1, 1e-12, 1e12) = 1.0000 (expected 1)
+Rebalancing when the range is left, 0.5% gas per rebalancing, v3 rate:
+ range return_lower           return_upper cagr_lower cagr_upper maxdd_upper time_in_range  n_rebalancings E_median
+  +-2%      -100.0% +660521387054491776.0%     -97.7% +508479.7%      -53.2%         53.4%             726   100.58
+  +-3%      -100.0% +344906307133589632.0%     -94.7% +436664.3%      -44.1%         67.7%             503    67.23
+  +-5%      -100.0%    +381011650987022.2%     -85.1%  +88518.1%      -31.8%         81.9%             282    40.54
+  +-7%       -99.8%      +1236014830204.3%     -76.7%  +23042.4%      -27.8%         88.0%             187    29.10
+ +-10%       -98.8%         +4387535704.4%     -64.5%   +6072.4%      -27.8%         92.4%             118    20.49
+ +-15%       -90.0%           +48054916.7%     -41.7%   +2043.6%      -29.8%         96.3%              57    13.81
+ +-20%       -79.4%            +2538961.1%     -30.9%    +976.3%      -31.8%         97.8%              35    10.43
+ +-30%       -60.4%              +86787.4%     -19.5%    +388.1%      -33.2%         98.7%              20     7.05
+ +-50%        -2.6%               +6518.0%      -0.6%    +167.0%      -37.0%         99.6%               7     4.22
+ +-75%      +188.3%               +2477.5%     +28.2%    +114.1%      -36.9%        100.0%               0     2.64
++-100%      +217.3%                +452.3%     +31.1%     +49.2%      -22.3%        100.0%               0     1.41
+Full-range reference: E = 1 in both cases -> +179.7% at both bounds.
+
+==========================================================================================
+PART C: THE +-100% ANOMALY
+==========================================================================================
+Start price 2022-03-27: $3,296 -> range [Pa, Pb] = $[0, 6,591]  (1 - 100% = 0, so the lower bound is zero)
+Price range in the window: min $995 (2022-06-18), max $4,832 (2025-08-22), end $1,863
+Days outside the range: 0
+ETH share of position value: start 22.7%, end 31.9%  (full range: always 50%)
+
+End, price only (without fees): full range -24.8%, +-100% -14.6%, hold 50/50 -21.7%, hold 23%/77% -9.9%
+End, total: full range +179.9%, +-100% +217.5%
+
+Year-end values (1.0 = start):
+           eth_price  full_total  pm100_total  full_price_only  pm100_price_only
+timestamp                                                                       
+2022         1196.13       0.849        1.033            0.602             0.733
+2023         2281.87       1.523        1.662            0.832             0.909
+2024         3337.78       2.542        2.531            1.006             1.003
+2025         2971.64       3.025        3.105            0.950             0.976
+2026         1862.60       2.799        3.175            0.752             0.854
+
+Ratio +-100% / full range: min 0.884 (2025-08-22), max 1.246 (2022-06-18), end 1.134
+Days with ETH price above start price: 18.5%

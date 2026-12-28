@@ -1,0 +1,170 @@
+IL formula: IL(r=2) = -5.7191% (expected -5.72%)
+Fixed list: 17 pairs, 25 v3 tiers (from block 1)
+
+====================================================================================================
+BLOCK 2: WINDOWS AND FILLED DAYS PER SERIES
+====================================================================================================
+       pair window_start window_end  days  filled_v2_apyBase  filled_price_T0  filled_price_T1  price_T0       price_T1
+  AAVE/WETH   2022-03-27 2026-10-31  1680                317                0                0  AAVEUSDT        ETHUSDT
+  COMP/WETH   2022-03-27 2026-10-31  1680                205                0                0  COMPUSDT        ETHUSDT
+  LINK/WETH   2022-03-27 2026-10-31  1680                 64                0                0  LINKUSDT        ETHUSDT
+ MATIC/WETH   2022-03-27 2024-09-10   899                 58                0                0 MATICUSDT        ETHUSDT
+   MKR/WETH   2022-03-27 2025-09-15  1269                 58                0                0   MKRUSDT        ETHUSDT
+  PEPE/WETH   2023-05-05 2026-10-31  1276                 61                0                0  PEPEUSDT        ETHUSDT
+   QNT/WETH   2022-03-27 2026-10-31  1680                572                0                0   QNTUSDT        ETHUSDT
+  RNDR/WETH   2022-03-27 2024-07-22   849                 58                0                0  RNDRUSDT        ETHUSDT
+  SHIB/WETH   2022-03-27 2026-10-31  1680                 64                0                0  SHIBUSDT        ETHUSDT
+   UNI/WETH   2022-03-27 2026-10-31  1680                 64                0                0   UNIUSDT        ETHUSDT
+  USDC/USDT   2023-03-11 2026-10-31  1331                 51                0                0  USDCUSDT Numeraire (=1)
+  USDC/WETH   2023-03-11 2026-10-31  1331                 61                0                0  USDCUSDT        ETHUSDT
+WBTC/BADGER   2023-04-28 2025-04-16   720                 45                0                0  WBTCUSDT     BADGERUSDT
+  WBTC/USDC   2023-04-28 2026-10-31  1283                763                0                0  WBTCUSDT       USDCUSDT
+  WBTC/WETH   2023-04-28 2026-10-31  1283                 61                0                0  WBTCUSDT        ETHUSDT
+   WETH/CRV   2022-03-27 2026-10-31  1680                216                0                0   ETHUSDT        CRVUSDT
+  WETH/USDT   2022-03-27 2026-10-31  1680                 64                0                0   ETHUSDT Numeraire (=1)
+
+v3 series (gaps within the common window, not filled for F1 -- F1 only uses days with both values):
+       pair v3_tier  gaps_v3  gaps_v2  days_v2_zero
+  AAVE/WETH    0.3%        8      317           121
+  COMP/WETH    0.3%        8      205            75
+  COMP/WETH      1%        8      205            75
+  LINK/WETH    0.3%        8       64            94
+ MATIC/WETH    0.3%        8       64            47
+   MKR/WETH    0.3%        8       64             2
+  PEPE/WETH    0.3%        5       61             0
+   QNT/WETH    0.3%        8      572            67
+  RNDR/WETH      1%        8       64             1
+  SHIB/WETH    0.3%        8       64           127
+   UNI/WETH    0.3%        8       64            57
+  USDC/USDT   0.01%       28       54           112
+  USDC/USDT   0.05%       28       54           112
+  USDC/WETH   0.01%      200       64            43
+  USDC/WETH   0.05%       28       64            43
+  USDC/WETH    0.3%       28       64            43
+  USDC/WETH      1%       28       64            43
+WBTC/BADGER    0.3%        8       54            92
+  WBTC/USDC    0.3%       28      766           112
+  WBTC/WETH   0.05%        8       64            18
+  WBTC/WETH    0.3%        8       64            18
+   WETH/CRV    0.3%        8      216             0
+  WETH/USDT   0.01%        3       38            47
+  WETH/USDT   0.05%        8       64            47
+  WETH/USDT    0.3%        8       64            47
+
+====================================================================================================
+BLOCK 3: F1 -- IS THE CORRECTION FACTOR STABLE?
+====================================================================================================
+       pair v3_tier  median  q25   q75  common_days  median_v3_apy  median_v2_apy
+  USDC/USDT   0.01%    3.60 1.37  9.30         1611           2.91           0.96
+  USDC/WETH   0.01%    4.76 0.45  9.23         1398          25.71           5.82
+  WETH/USDT   0.01%    6.62 4.04 10.26         1056          44.65           6.27
+  USDC/USDT   0.05%    2.00 0.61  6.80         1611           1.75           0.96
+  USDC/WETH   0.05%    3.56 2.55  5.24         1601          23.25           6.25
+  WETH/USDT   0.05%    4.17 2.63  6.62         1621          29.26           7.02
+  WBTC/WETH   0.05%    8.86 5.31 13.62         1621          10.20           1.23
+  COMP/WETH    0.3%    0.18 0.03  2.81         1483           0.89           4.13
+WBTC/BADGER    0.3%    1.63 0.97  2.40         1631           2.83           1.78
+ MATIC/WETH    0.3%    1.99 0.38  4.05         1621          11.09           5.73
+   QNT/WETH    0.3%    2.74 1.39  4.62         1113          22.88           8.75
+  SHIB/WETH    0.3%    2.76 1.24  5.12         1621          21.95           6.24
+  USDC/WETH    0.3%    3.04 1.94  4.72         1601          19.89           6.25
+  WETH/USDT    0.3%    3.22 1.68  6.43         1621          24.79           7.02
+  PEPE/WETH    0.3%    3.45 0.41  6.22         1236          25.65           7.81
+   MKR/WETH    0.3%    3.51 1.86  4.83         1621           8.88           2.88
+   UNI/WETH    0.3%    3.71 2.37  5.15         1621          11.67           3.24
+  WBTC/WETH    0.3%    3.87 2.03  6.80         1621           4.97           1.23
+   WETH/CRV    0.3%    4.77 2.16  8.62         1471          20.86           5.05
+  WBTC/USDC    0.3%    5.61 3.34  9.31          924          13.31           2.09
+  AAVE/WETH    0.3%    6.42 3.03 11.79         1370          17.53           3.25
+  LINK/WETH    0.3%    8.29 4.98 12.48         1621          22.75           3.15
+  COMP/WETH      1%    0.02 0.00  1.02         1483           0.10           4.13
+  USDC/WETH      1%    1.22 0.65  1.87         1601           7.48           6.25
+  RNDR/WETH      1%    4.63 2.68  6.74         1621          45.04          10.94
+
+Spread across all pair tiers: highest 8.86 (WBTC/WETH 0.05%) / lowest 0.02 (COMP/WETH 1%) = 461.4
+
+Grouped by fee tier (pair medians):
+         count   min  median   max  max/min
+v3_tier                                    
+0.01%        3  3.60    4.76  6.62     1.84
+0.05%        4  2.00    3.87  8.86     4.43
+0.3%        15  0.18    3.45  8.29    45.55
+1%           3  0.02    1.22  4.63   241.43
+
+VERDICT F1 (all pair tiers): 461.4 -> NOT TRANSFERABLE (> 4)
+  within tier 0.01%: 1.8 -> STABLE (< 2)
+  within tier 0.05%: 4.4 -> NOT TRANSFERABLE (> 4)
+  within tier 0.3%: 45.5 -> NOT TRANSFERABLE (> 4)
+  within tier 1%: 241.4 -> NOT TRANSFERABLE (> 4)
+
+TVL of the v2 pool ($M) in the F2 window:
+       pair  tvl_v2_start_musd  tvl_v2_end_musd  tvl_v2_min_musd
+  AAVE/WETH               0.76             0.07             0.05
+  COMP/WETH               0.44             0.14             0.10
+  LINK/WETH               6.95             1.33             0.86
+ MATIC/WETH               3.41             0.54             0.51
+   MKR/WETH               8.04             1.94             0.93
+  PEPE/WETH              14.33            31.61             3.19
+   QNT/WETH               0.74             0.11             0.05
+  RNDR/WETH               0.58             0.89             0.09
+  SHIB/WETH               3.51             0.53             0.40
+   UNI/WETH              40.61             3.66             1.78
+  USDC/USDT               7.25             3.64             2.84
+  USDC/WETH              66.67            19.28            15.93
+WBTC/BADGER               0.79             0.41             0.39
+  WBTC/USDC               0.18             0.10             0.09
+  WBTC/WETH              10.04             8.18             6.07
+   WETH/CRV               2.32             0.10             0.07
+  WETH/USDT             170.47            13.90             9.73
+
+====================================================================================================
+BLOCK 4: F2 -- DOES FULL RANGE (v2 RATE) BEAT HOLDING?
+====================================================================================================
+       pair  years return_lp return_hold  excess cagr_lp cagr_hold maxdd_lp maxdd_hold il_cumulative fees_cumulative
+  AAVE/WETH   4.60    +34.9%      -26.2%  +61.1%   +6.7%     -6.4%   -75.8%     -76.5%         -0.3%          +82.3%
+  COMP/WETH   4.60    +35.5%      -57.6%  +93.1%   +6.8%    -17.0%   -77.5%     -78.2%        -21.2%         +291.2%
+  LINK/WETH   4.60     -8.9%      -31.2%  +22.3%   -2.0%     -7.8%   -69.9%     -70.4%         -0.0%          +32.3%
+ MATIC/WETH   2.46    -42.8%      -52.6%   +9.7%  -20.4%    -26.2%   -75.0%     -75.5%        -15.1%          +41.6%
+   MKR/WETH   3.47    +32.6%      +12.7%  +19.9%   +8.5%     +3.5%   -71.7%     -72.9%         -2.4%          +20.5%
+  PEPE/WETH   3.49   +164.4%      +23.6% +140.8%  +32.1%     +6.3%   -79.4%     -84.5%         -0.4%         +112.8%
+   QNT/WETH   4.60    +77.7%       +1.8%  +75.8%  +13.3%     +0.4%   -67.4%     -69.0%         -5.5%          +84.7%
+  RNDR/WETH   2.32   +192.0%      +77.8% +114.2%  +58.7%    +28.1%   -81.7%     -80.7%         -8.9%          +80.2%
+  SHIB/WETH   4.60    -23.6%      -56.6%  +33.0%   -5.7%    -16.6%   -76.3%     -75.0%        -18.4%         +116.1%
+   UNI/WETH   4.60    -17.5%      -34.7%  +17.2%   -4.1%     -8.8%   -75.7%     -75.7%         -0.1%          +26.5%
+  USDC/USDT   3.64     +7.9%       +2.2%   +5.7%   +2.1%     +0.6%    -0.1%      -0.2%         -0.0%           +5.6%
+  USDC/WETH   3.64    +67.6%      +28.8%  +38.8%  +15.2%     +7.2%   -39.9%     -51.2%         -1.8%          +32.4%
+WBTC/BADGER   1.97     -4.5%      +56.6%  -61.1%   -2.3%    +25.6%   -67.2%     -52.0%        -43.5%           +8.0%
+  WBTC/USDC   3.51    +68.4%      +81.9%  -13.5%  +16.0%    +18.6%   -30.1%     -42.9%        -10.6%           +3.6%
+  WBTC/WETH   3.51    +90.9%      +91.4%   -0.5%  +20.2%    +20.3%   -59.9%     -58.0%         -7.4%           +7.7%
+   WETH/CRV   4.60    -35.7%      -60.4%  +24.7%   -9.2%    -18.2%   -75.0%     -76.1%        -31.3%         +135.4%
+  WETH/USDT   4.60    +27.3%      -15.8%  +43.1%   +5.4%     -3.7%   -44.5%     -40.2%         -1.8%          +53.6%
+
+Median excess: +24.7%; positive for 14 of 17 pairs
+VERDICT F2: DIRECTION CONFIRMED
+Median CAGR LP +6.7%, median CAGR hold +0.4%
+Max. drawdown LP WORSE than holding: 6 of 17 pairs (RNDR/WETH, SHIB/WETH, UNI/WETH, WBTC/BADGER, WBTC/WETH, WETH/USDT)
+
+====================================================================================================
+BLOCK 5: F3 -- IL VS. PRICE PATH
+====================================================================================================
+       pair   P_start     P_end     P_max     P_min  abs_ln_end_start il_cumulative fees_cumulative  il_exceeds_fees
+  AAVE/WETH   0.05134   0.05937    0.1129   0.02331            0.1452         -0.3%          +82.3%            False
+  COMP/WETH   0.03823  0.009097   0.04875  0.007463             1.436        -21.2%         +291.2%            False
+  LINK/WETH  0.005119  0.005174   0.00851  0.002939           0.01065         -0.0%          +32.3%            False
+ MATIC/WETH 0.0005143 0.0001588 0.0008997 0.0001508             1.175        -15.1%          +41.6%            False
+   MKR/WETH    0.6248    0.4009     1.188    0.3181            0.4436         -2.4%          +20.5%            False
+  PEPE/WETH 1.871e-09 2.217e-09  7.55e-09 3.788e-10            0.1694         -0.4%         +112.8%            False
+   QNT/WETH   0.04512   0.08916    0.1577   0.01939            0.6811         -5.5%          +84.7%            False
+  RNDR/WETH  0.000849  0.002044  0.003814 0.0003015            0.8785         -8.9%          +80.2%            False
+  SHIB/WETH 7.759e-09  2.07e-09 9.899e-09 2.052e-09             1.321        -18.4%         +116.1%            False
+   UNI/WETH  0.003462  0.003149  0.005882  0.001349           0.09481         -0.1%          +26.5%            False
+  USDC/USDT    0.9592     1.001     1.002    0.9592           0.04291         -0.0%           +5.6%            False
+  USDC/WETH 0.0006516 0.0004439 0.0006792  0.000207            0.3839         -1.8%          +32.4%            False
+WBTC/BADGER 1.058e+04 1.103e+05 1.103e+05      7119             2.344        -43.5%           +8.0%             True
+  WBTC/USDC 2.943e+04 7.741e+04 1.247e+05 2.502e+04             0.967        -10.6%           +3.6%             True
+  WBTC/WETH     15.55     34.36     55.39     14.25            0.7927         -7.4%           +7.7%            False
+   WETH/CRV      1259      7945 1.283e+04      1022             1.842        -31.3%         +135.4%            False
+  WETH/USDT      3296      2256      4832     995.1            0.3792         -1.8%          +53.6%            False
+
+Correlation |ln(P_end/P_start)| vs. cumulative IL: Pearson -0.98, Spearman -1.00  (IL is negative: negative correlation = larger price move, more IL)
+IL exceeds cumulative fees: 2 of 17 pairs

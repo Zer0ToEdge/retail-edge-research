@@ -1,0 +1,31 @@
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Raw data
+*.parquet
+*.db
+*.zip
+*.xls
+*.xlsx
+**/eth_data/
+**/pool_history/
+**/binance_1d/
+**/pool_history_*.csv
+**/pools_snapshot_*.json
+**/binance_spot_symbols.txt
+**/defillama_pools_uniswap_v3.csv
+
+# Generated output that is not part of the repo
+**/excluded_B2_single_pool.csv
+**/lp_backtest_equity_curves.csv
+**/A4_run_v3_reference/
+**/cross_section/results/path_*.csv
+**/fee_check/*.csv
+**/fee_check/*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
