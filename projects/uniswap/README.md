@@ -25,12 +25,20 @@ Summary of the findings: [fact sheet](../../factsheets/uniswap.md).
 1. `block1_pool_selection.py`
 2. `block2to5_cross_section.py`
 
+**Protocol fee and MSCI World** (run in `protocol_fee/`, after the steps above)
+
+1. `recalculate_protocol_fee.py` produces the final numbers, with the v2 protocol fee since 2025-12-27
+2. `msci_world_comparison.py`
+
+The results in `fee_check/` and `cross_section/` do not include the protocol fee. They are kept as intermediate results.
+
 ## What cannot be fully reproduced
 
 - **Pool selection:** It is based on a DefiLlama snapshot of 2026-11-11, which is not included. The resulting selection is in `cross_section/data/`.
 - **Symbol list:** Both scripts in `cross_section/` read `data/binance_spot_symbols.txt`, a list of Binance spot symbols separated by whitespace. It is not included, and there is no script for it.
-- **Fee spikes:** There is no script for `cross_section/results/F2_fee_spike_diagnosis.csv`, only the result.
+- **Fee spikes:** The original script for `cross_section/results/F2_fee_spike_diagnosis.csv` is missing. `recalculate_protocol_fee.py` reproduces the columns used in the fact sheet.
+- **Protocol fee:** Data downloaded after DefiLlama's fix of 2026-11-17 may already include the fee for later days. It must not be deducted twice.
 
 ## Changes from the original scripts
 
-Comments, output, file names and column names were translated from German. The calculations are unchanged.
+Comments, output, file names and column names were translated from German. The calculations are unchanged. The scripts in `protocol_fee/` are new.

@@ -1,7 +1,7 @@
 # Can a small account beat the market with public data?
 
 I'm testing trading ideas to find out, and publishing what I find, including
-what I got wrong. 13 projects so far. None is a clear yes.
+what I got wrong. 13 projects covering 16 ideas so far. None is a clear yes.
 
 A yes would have to beat the MSCI World after costs, at similar risk, with data
 anyone can get, at small size, and on data I didn't search on.
@@ -15,14 +15,17 @@ otherwise. Costs are only included where stated.
 |---|---|
 | [Uniswap liquidity](factsheets/uniswap.md) | Only useful as an add-on for tokens you already hold |
 | Closed-end fund discount (ADX) | Some timing value until about 2007, but buy and hold returned more |
+| Closed-end fund discounts, broad universe | Dropped: 2.3% a year after estimated costs, holding all funds made 7.0% |
 | Private lender discounts (BDC) | Open: can't be told apart from noise |
+| Spin-offs | Dropped: slightly behind the S&P 500, with a larger drawdown |
 | DeFi micro-markets | Rejected: no reliable profit in paper trading, almost no capacity |
 | Avoiding new Binance listings | Not confirmed after recalculation |
 | Post-earnings drift | Dropped: not adjusted for the market or costs |
 | Insider buying, micro-caps | Dropped: no usable signal |
 | Altcoins after Bitcoin breakouts | Dropped: main idea failed, data problems |
 | Pairs trading | Dropped: no robust edge |
-| Trend following and breakouts | Dropped: no robust edge |
+| Trend following | Dropped: no robust edge |
+| Breakouts | Dropped: no robust edge |
 | Funding rate contrarian | Dropped: no robust edge |
 | Price-zone reversals | Dropped: no robust edge |
 | Country ETF premium (EWJ) | Dropped: effect was mostly a measurement error |
