@@ -1,0 +1,121 @@
+MSCI WORLD, NET, USD: calculated annual returns against MSCI factsheets
+  25 official years, largest difference 0.00 points. 1993-2000: no official figure available.
+
+KEY FIGURES
+rule   cash           period                  strategy  share_invested  return_per_year  max_drawdown  sharpe_excess  sharpe_raw  max_drawdown_old
+ 10%     0%            total                    signal          0.5633           0.0961       -0.3542         0.6577      0.8340           -0.3542
+ 10%     0%            total               fixed share          0.5633           0.0615       -0.3369         0.4305      0.6699           -0.3369
+ 10%     0%            total fixed share of the period          0.5633           0.0615       -0.3369         0.4305      0.6699           -0.3369
+ 10%     0%       until 2007                    signal          0.6556           0.1194       -0.0774         0.8265      1.2155           -0.0774
+ 10%     0%       until 2007               fixed share          0.5633           0.0507       -0.3369         0.1633      0.5940           -0.3369
+ 10%     0%       until 2007 fixed share of the period          0.6556           0.0585       -0.3820         0.2302      0.5866           -0.3820
+ 10%     0% crisis 2008-2011                    signal          0.4583           0.0019       -0.3342         0.0673      0.0111           -0.3342
+ 10%     0% crisis 2008-2011               fixed share          0.5633          -0.0147       -0.3052        -0.1014     -0.0373           -0.2757
+ 10%     0% crisis 2008-2011 fixed share of the period          0.4583          -0.0109       -0.2550        -0.1103     -0.0262           -0.2295
+ 10%     0%        from 2012                    signal          0.4971           0.0993       -0.1203         0.7898      0.8709           -0.1203
+ 10%     0%        from 2012               fixed share          0.5633           0.0948       -0.1415         0.9299      1.0588           -0.1415
+ 10%     0%        from 2012 fixed share of the period          0.4971           0.0837       -0.1255         0.9031      1.0640           -0.1255
+ 10% T-bill            total                    signal          0.5633           0.1058       -0.3342         0.7419      0.9178           -0.3342
+ 10% T-bill            total               fixed share          0.5633           0.0733       -0.3156         0.5558      0.7932           -0.3156
+ 10% T-bill            total fixed share of the period          0.5633           0.0733       -0.3156         0.5558      0.7932           -0.3156
+ 10% T-bill       until 2007                    signal          0.6556           0.1309       -0.0774         0.9441      1.3370           -0.0774
+ 10% T-bill       until 2007               fixed share          0.5633           0.0688       -0.3156         0.3706      0.7983           -0.3156
+ 10% T-bill       until 2007 fixed share of the period          0.6556           0.0729       -0.3663         0.3706      0.7251           -0.3663
+ 10% T-bill crisis 2008-2011                    signal          0.4583           0.0058       -0.3342         0.0905      0.0300           -0.3342
+ 10% T-bill crisis 2008-2011               fixed share          0.5633          -0.0126       -0.3003        -0.0845     -0.0222           -0.2715
+ 10% T-bill crisis 2008-2011 fixed share of the period          0.4583          -0.0083       -0.2485        -0.0845     -0.0031           -0.2240
+ 10% T-bill        from 2012                    signal          0.4971           0.1090       -0.1203         0.8780      0.9610           -0.1203
+ 10% T-bill        from 2012               fixed share          0.5633           0.1028       -0.1382         1.0174      1.1447           -0.1382
+ 10% T-bill        from 2012 fixed share of the period          0.4971           0.0928       -0.1216         1.0174      1.1758           -0.1216
+ 20%     0%            total                    signal          0.6923           0.0984       -0.4856         0.6124      0.7485           -0.4856
+ 20%     0%            total               fixed share          0.6923           0.0748       -0.3992         0.4840      0.6587           -0.3992
+ 20%     0%            total fixed share of the period          0.6923           0.0748       -0.3992         0.4840      0.6587           -0.3992
+ 20%     0%       until 2007                    signal          0.7500           0.1228       -0.1829         0.7431      1.0378           -0.1829
+ 20%     0%       until 2007               fixed share          0.6923           0.0616       -0.3992         0.2519      0.5837           -0.3992
+ 20%     0%       until 2007 fixed share of the period          0.7500           0.0663       -0.4254         0.2815      0.5790           -0.4254
+ 20%     0% crisis 2008-2011                    signal          0.8333          -0.0085       -0.4856         0.0340      0.0513           -0.4455
+ 20%     0% crisis 2008-2011               fixed share          0.6923          -0.0201       -0.3631        -0.0942     -0.0510           -0.3296
+ 20%     0% crisis 2008-2011 fixed share of the period          0.8333          -0.0268       -0.4219        -0.0888     -0.0659           -0.3848
+ 20%     0%        from 2012                    signal          0.5943           0.1045       -0.1281         0.8039      0.8735           -0.1281
+ 20%     0%        from 2012               fixed share          0.6923           0.1166       -0.1722         0.9673      1.0487           -0.1722
+ 20%     0%        from 2012 fixed share of the period          0.5943           0.1001       -0.1489         0.9404      1.0564           -0.1489
+ 20% T-bill            total                    signal          0.6923           0.1052       -0.4856         0.6636      0.7989           -0.4856
+ 20% T-bill            total               fixed share          0.6923           0.0832       -0.3856         0.5558      0.7295           -0.3856
+ 20% T-bill            total fixed share of the period          0.6923           0.0832       -0.3856         0.5558      0.7295           -0.3856
+ 20% T-bill       until 2007                    signal          0.7500           0.1300       -0.1829         0.8040      1.0984           -0.1829
+ 20% T-bill       until 2007               fixed share          0.6923           0.0744       -0.3856         0.3706      0.7008           -0.3856
+ 20% T-bill       until 2007 fixed share of the period          0.7500           0.0768       -0.4149         0.3706      0.6669           -0.4149
+ 20% T-bill crisis 2008-2011                    signal          0.8333          -0.0084       -0.4856         0.0343      0.0516           -0.4455
+ 20% T-bill crisis 2008-2011               fixed share          0.6923          -0.0186       -0.3599        -0.0845     -0.0423           -0.3268
+ 20% T-bill crisis 2008-2011 fixed share of the period          0.8333          -0.0260       -0.4203        -0.0845     -0.0620           -0.3835
+ 20% T-bill        from 2012                    signal          0.5943           0.1129       -0.1281         0.8768      0.9476           -0.1281
+ 20% T-bill        from 2012               fixed share          0.6923           0.1223       -0.1700         1.0174      1.0981           -0.1700
+ 20% T-bill        from 2012 fixed share of the period          0.5943           0.1075       -0.1459         1.0174      1.1321           -0.1459
+   -      -            total          ADX buy and hold          1.0000           0.1054       -0.5285         0.5558      0.6318           -0.5285
+   -      -            total            MSCI World net          1.0000           0.0887       -0.5403         0.4780      0.5674           -0.5403
+   -      -            total      S&P 500 total return          1.0000           0.1092       -0.5095         0.6063      0.6960           -0.5095
+   -      -            total                    T-bill          0.0000           0.0257           NaN            NaN         NaN               NaN
+   -      -       until 2007          ADX buy and hold          1.0000           0.0864       -0.5285         0.3706      0.5587           -0.5285
+   -      -       until 2007            MSCI World net          1.0000           0.0971       -0.4680         0.4753      0.7050           -0.4680
+   -      -       until 2007      S&P 500 total return          1.0000           0.1049       -0.4473         0.5167      0.7289           -0.4473
+   -      -       until 2007                    T-bill          0.0000           0.0401           NaN            NaN         NaN               NaN
+   -      - crisis 2008-2011          ADX buy and hold          1.0000          -0.0359       -0.4856        -0.0845     -0.0836           -0.4455
+   -      - crisis 2008-2011            MSCI World net          1.0000          -0.0503       -0.5144        -0.1376     -0.1418           -0.5004
+   -      - crisis 2008-2011      S&P 500 total return          1.0000          -0.0164       -0.4845         0.0000     -0.0050           -0.4641
+   -      - crisis 2008-2011                    T-bill          0.0000           0.0048           NaN            NaN         NaN               NaN
+   -      -        from 2012          ADX buy and hold          1.0000           0.1684       -0.2429         1.0174      1.0241           -0.2429
+   -      -        from 2012            MSCI World net          1.0000           0.1212       -0.2542         0.7774      0.8036           -0.2542
+   -      -        from 2012      S&P 500 total return          1.0000           0.1509       -0.2387         0.9581      0.9867           -0.2387
+   -      -        from 2012                    T-bill          0.0000           0.0169           NaN            NaN         NaN               NaN
+
+SIGNALS
+ rule  signal_months  entries_from_cash  share_invested                                                         entries
+  0.1             90                  8          0.5633 1994-02 1998-09 2004-01 2008-10 2012-01 2015-09 2020-08 2022-06
+  0.2            124                  7          0.6923         1993-10 2003-10 2007-12 2012-01 2014-09 2020-08 2022-05
+
+RANDOM COMPARISON (percentile = share of random runs that did worse, ties not counted)
+                                        0           1          2          3           4           5          6          7
+rule                                  10%         10%        10%        10%         20%         20%        20%        20%
+period                         until 2007  until 2007  from 2012  from 2012  until 2007  until 2007  from 2012  from 2012
+cash                                   0%      T-bill         0%     T-bill          0%      T-bill         0%     T-bill
+phases                                  3           3          4          4           3           3          4          4
+share_invested                     0.6592      0.6592     0.4971     0.4971      0.7542      0.7542     0.5943     0.5943
+share_random                       0.6592      0.6592     0.4945     0.4945      0.7542      0.7542     0.5922     0.5922
+return_per_year                    0.1201      0.1315     0.0993      0.109      0.1235      0.1306     0.1045     0.1129
+return_per_year_random_median      0.0594      0.0736     0.0767     0.0859      0.0695      0.0804     0.0906     0.0984
+return_per_year_percentile          98.58       98.23      89.39       90.3       97.95       97.38      78.28      80.42
+max_drawdown                      -0.0774     -0.0774    -0.1203    -0.1203     -0.1829     -0.1829    -0.1281    -0.1281
+max_drawdown_random_median        -0.4372     -0.4237    -0.2051    -0.2051     -0.5285     -0.5285    -0.2187    -0.2052
+max_drawdown_percentile             99.59       99.58      94.83      94.36       91.16       90.45      96.45      96.19
+sharpe_excess                      0.8309       0.947     0.7898      0.878      0.7469      0.8064     0.8039     0.8768
+sharpe_excess_random_median        0.2103      0.3175     0.5921     0.6762      0.2721      0.3479     0.6603     0.7241
+sharpe_excess_percentile            99.42       99.26      86.53      86.73       98.24       97.58      81.84       83.7
+
+EXECUTION (cash earns the T-bill rate)
+period                                total  until 2007  crisis 2008-2011  from 2012
+rule execution                                                                      
+10%  same close, as in the test      0.1058      0.1309            0.0058     0.1090
+     same close, Yahoo prices        0.1058      0.1309            0.0058     0.1090
+     next trading day, Yahoo prices  0.1047      0.1279            0.0109     0.1081
+     one month later                 0.1031      0.1196            0.0401     0.1040
+     held 12 instead of 13 months    0.1043      0.1359           -0.0107     0.1056
+20%  same close, as in the test      0.1052      0.1300           -0.0084     0.1129
+     same close, Yahoo prices        0.1051      0.1298           -0.0084     0.1129
+     next trading day, Yahoo prices  0.1047      0.1289           -0.0016     0.1107
+     one month later                 0.0941      0.1194           -0.0115     0.0989
+     held 12 instead of 13 months    0.1105      0.1495           -0.0102     0.1061
+period                               total  until 2007  crisis 2008-2011  from 2012
+rule execution                                                                     
+10%  same close, as in the test       0.74        0.94              0.09       0.88
+     same close, Yahoo prices         0.74        0.94              0.09       0.88
+     next trading day, Yahoo prices   0.68        0.89              0.13       0.86
+     one month later                  0.73        0.76              0.31       0.87
+     held 12 instead of 13 months     0.74        1.00             -0.01       0.86
+20%  same close, as in the test       0.66        0.80              0.03       0.88
+     same close, Yahoo prices         0.66        0.80              0.03       0.88
+     next trading day, Yahoo prices   0.64        0.82              0.09       0.85
+     one month later                  0.59        0.72              0.02       0.78
+     held 12 instead of 13 months     0.73        1.07              0.03       0.83
+
+2007-11: discount -14.38%, threshold 20% rule -14.36%, 10% rule -14.61%
+Discount at the end of 2011-12: -16.46%, 2026-07: -0.85%. The change adds 1.18% per year to buy and hold since 2012

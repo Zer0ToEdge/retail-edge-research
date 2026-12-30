@@ -14,8 +14,8 @@ otherwise. Costs are only included where stated.
 | Project | Result |
 |---|---|
 | [Uniswap liquidity](factsheets/uniswap.md) | Only useful as an add-on for tokens you already hold |
-| Closed-end fund discount (ADX) | Some timing value until about 2007, no clear advantage since 2012 |
-| Closed-end fund discounts, broad universe | Dropped: 5.4% a year after estimated costs, holding all funds made 7.2% |
+| [Closed-end fund discount (ADX)](factsheets/adx.md) | Some timing value until about 2007, no clear advantage since 2012 |
+| [Closed-end fund discounts, broad universe](factsheets/cef_broad.md) | Dropped: 5.4% a year after estimated costs, holding all funds made 7.2% |
 | Private lender discounts (BDC) | Open: can't be told apart from noise |
 | Spin-offs | Dropped: slightly behind the S&P 500, with a larger drawdown |
 | DeFi micro-markets | Rejected: no reliable profit in paper trading, almost no capacity |
@@ -49,7 +49,7 @@ open an issue.
 ## Usage
 
 1. `py -m pip install -r requirements.txt`
-2. Get the raw data. Sources and order of the scripts are listed in the project folder, see [projects/uniswap](projects/uniswap/README.md).
+2. Get the raw data. Sources and order of the scripts are listed in the project folder, for example [projects/uniswap](projects/uniswap/README.md).
 3. Run each script from its own folder.
 
 Raw data is not included. A new download may give slightly different numbers, because providers revise their data.

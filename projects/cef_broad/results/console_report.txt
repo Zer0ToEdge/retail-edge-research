@@ -1,0 +1,63 @@
+Funds listed by CEFConnect when downloaded: 360; with prices: 359; used: 283 (at least 2,000 days, no gap above 20 days)
+Left out for a short history: 71, for gaps: 5
+First day 2014-09-02, last day 2026-09-02
+Funds whose data ends before 2026-08-15: 0 of 283
+Funds without any distribution data: 4
+Days with fewer than 100 funds: 49 of 3084
+
+                                                  version      period      start        end  return_per_year  max_drawdown  sharpe_raw  sharpe_excess
+                                   original, before costs       total 2015-02-25 2026-09-02           0.0687       -0.3906      0.5457            NaN
+                                    original, after costs       total 2015-02-25 2026-09-02           0.0228       -0.3928      0.1836            NaN
+                                      original, all funds       total 2015-02-25 2026-09-02           0.0705       -0.3937      0.5437            NaN
+                         signal day counted, before costs       total 2015-03-06 2026-08-31           0.0772       -0.3548      0.6362         0.5175
+                   signal day counted, cost charged twice       total 2015-03-06 2026-08-31           0.0286       -0.3581      0.2392         0.1162
+                    signal day counted, cost charged once       total 2015-03-06 2026-08-31           0.0527       -0.3565      0.4378         0.3166
+                     bought at signal close, before costs       total 2015-03-06 2026-08-31           0.0788       -0.3546      0.6493         0.5306
+               bought at signal close, cost charged twice       total 2015-03-06 2026-08-31           0.0302       -0.3577      0.2525         0.1292
+                bought at signal close, cost charged once       total 2015-03-06 2026-08-31           0.0542       -0.3561      0.4512         0.3298
+                            bought next day, before costs       total 2015-03-06 2026-08-31           0.0781       -0.3545      0.6432         0.5245
+                      bought next day, cost charged twice       total 2015-03-06 2026-08-31           0.0295       -0.3576      0.2468         0.1232
+                       bought next day, cost charged once       total 2015-03-06 2026-08-31           0.0535       -0.3560      0.4454         0.3238
+                                                all funds       total 2015-03-06 2026-08-31           0.0717       -0.3937      0.5488         0.4480
+                                     S&P 500 total return       total 2015-03-06 2026-08-31           0.1404       -0.3379      0.7376         0.7081
+EXPLORATORY cheapest fifth, bought next day, before costs       total 2015-03-06 2026-08-31           0.1090       -0.4405      0.6933         0.6368
+ EXPLORATORY cheapest fifth, bought next day, after costs       total 2015-03-06 2026-08-31           0.0869       -0.4420      0.5582         0.4986
+                         signal day counted, before costs  first half 2015-03-06 2020-10-29           0.0684       -0.3548      0.4815         0.4856
+                   signal day counted, cost charged twice  first half 2015-03-06 2020-10-29           0.0208       -0.3581      0.1482         0.1453
+                    signal day counted, cost charged once  first half 2015-03-06 2020-10-29           0.0443       -0.3565      0.3150         0.3154
+                     bought at signal close, before costs  first half 2015-03-06 2020-10-29           0.0697       -0.3546      0.4905         0.4948
+               bought at signal close, cost charged twice  first half 2015-03-06 2020-10-29           0.0221       -0.3577      0.1574         0.1547
+                bought at signal close, cost charged once  first half 2015-03-06 2020-10-29           0.0457       -0.3561      0.3241         0.3248
+                            bought next day, before costs  first half 2015-03-06 2020-10-29           0.0706       -0.3545      0.4961         0.5006
+                      bought next day, cost charged twice  first half 2015-03-06 2020-10-29           0.0228       -0.3576      0.1622         0.1600
+                       bought next day, cost charged once  first half 2015-03-06 2020-10-29           0.0464       -0.3560      0.3292         0.3301
+                                                all funds  first half 2015-03-06 2020-10-29           0.0561       -0.3937      0.3559         0.3729
+                                     S&P 500 total return  first half 2015-03-06 2020-10-29           0.1086       -0.3379      0.5332         0.5805
+EXPLORATORY cheapest fifth, bought next day, before costs  first half 2015-03-06 2020-10-29           0.0652       -0.4405      0.3351         0.3834
+ EXPLORATORY cheapest fifth, bought next day, after costs  first half 2015-03-06 2020-10-29           0.0444       -0.4420      0.2303         0.2755
+                         signal day counted, before costs second half 2020-10-29 2026-08-31           0.0858       -0.2589      0.8866         0.5771
+                   signal day counted, cost charged twice second half 2020-10-29 2026-08-31           0.0363       -0.2999      0.3838         0.0797
+                    signal day counted, cost charged once second half 2020-10-29 2026-08-31           0.0608       -0.2761      0.6354         0.3276
+                     bought at signal close, before costs second half 2020-10-29 2026-08-31           0.0877       -0.2575      0.9071         0.5964
+               bought at signal close, cost charged twice second half 2020-10-29 2026-08-31           0.0381       -0.2967      0.4047         0.0978
+                bought at signal close, cost charged once second half 2020-10-29 2026-08-31           0.0626       -0.2748      0.6566         0.3468
+                            bought next day, before costs second half 2020-10-29 2026-08-31           0.0854       -0.2597      0.8841         0.5736
+                      bought next day, cost charged twice second half 2020-10-29 2026-08-31           0.0360       -0.3051      0.3854         0.0759
+                       bought next day, cost charged once second half 2020-10-29 2026-08-31           0.0604       -0.2768      0.6363         0.3252
+                                                all funds second half 2020-10-29 2026-08-31           0.0871       -0.2518      0.8985         0.5887
+                                     S&P 500 total return second half 2020-10-29 2026-08-31           0.1721       -0.2449      0.9874         0.8556
+EXPLORATORY cheapest fifth, bought next day, before costs second half 2020-10-29 2026-08-31           0.1531       -0.1909      1.4482         1.1538
+ EXPLORATORY cheapest fifth, bought next day, after costs second half 2020-10-29 2026-08-31           0.1297       -0.2067      1.2440         0.9492
+
+Share of the portfolio swapped per rebalancing: 38.3% on average, 12.0 rebalancings a year
+Cheapest fifth: 33.5% swapped per rebalancing
+All 21 possible rebalancing days, bought next day, from 2015-04-20: before costs 7.24% to 7.95%, after costs 4.77% to 5.52%, all funds 7.09%
+EXPLORATORY cheapest fifth, same comparison, after costs: 7.59% to 9.12%
+
+Average return over 21 trading days, before costs, periods without overlap:
+  bought at signal close, 137 periods, cheapest to most expensive fifth: 0.99%, 0.88%, 0.76%, 0.54%, -0.06%
+    rank correlation of the discount with the return -0.097 on average, t = -6.1 (negative = cheap funds did better)
+  bought next day, 137 periods, cheapest to most expensive fifth: 0.92%, 0.83%, 0.72%, 0.57%, 0.04%
+    rank correlation of the discount with the return -0.081 on average, t = -4.9 (negative = cheap funds did better)
+MSCI World net, month-end values, 2015-02-28 to 2026-08-31: 11.23% per year, largest drawdown -25.4%, sharpe_excess 0.66
+Funds with a debt-related word in their name: 108 of 283

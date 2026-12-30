@@ -16,6 +16,14 @@
 **/pools_snapshot_*.json
 **/binance_spot_symbols.txt
 **/defillama_pools_uniswap_v3.csv
+**/raw_data/
+**/cef_price_data/
+**/cef_distribution_data/
+**/adx/ADX.csv
+**/adx_premium_discount_monthly.csv
+**/cef_total_return_panel.csv
+**/cef_universe.csv
+**/cef_data_quality.csv
 
 # Generated output that is not part of the repo
 **/excluded_B2_single_pool.csv
@@ -24,6 +32,8 @@
 **/cross_section/results/path_*.csv
 **/fee_check/*.csv
 **/fee_check/*.png
+**/adx/adx_mean_reversion.csv
+**/distributions/results/*.csv
 
 # Python
 __pycache__/

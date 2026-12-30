@@ -1,0 +1,177 @@
+yfinance ADX: 11762 trading days, 1980-03-17 to 2026-11-13
+
+==============================================================================
+CHECK 1: is the close already adjusted for splits?
+==============================================================================
+Splits reported by Yahoo: {Timestamp('2000-10-20 00:00:00'): 1.5}
+                Close   r_close
+Date                           
+2000-10-13  24.250000       NaN
+2000-10-16  24.666668  0.017182
+2000-10-17  24.291668 -0.015203
+2000-10-18  24.000000 -0.012007
+2000-10-19  24.625000  0.026042
+2000-10-20  25.125000  0.020305
+2000-10-23  25.625000  0.019900
+2000-10-24  25.687500  0.002439
+2000-10-25  25.375000 -0.012165
+2000-10-26  24.875000 -0.019704
+2000-10-27  24.812500 -0.002513
+Return of the close on the split day 2000-10-20: +2.03% (about -33% would be expected without adjustment)
+CEFConnect monthly price vs. Yahoo close: median difference +0.000%, max |diff.| 50.04%, prices around the split: {Period('2000-09', 'M'): {'share_price': 25.75, 'yf_close': 25.75}, Period('2000-10', 'M'): {'share_price': 25.0, 'yf_close': 25.0}, Period('2000-11', 'M'): {'share_price': 21.38, 'yf_close': 21.31}}
+Correlation of monthly returns, CEFConnect vs. Yahoo: 0.8322
+CHECK 1: PASSED -- the Yahoo close is split-adjusted, the difference contains no splits.
+
+==============================================================================
+CHECK 3: comparison with independently documented distributions
+==============================================================================
+      issuer  yfinance  cefconnect  diff_yf  diff_cefc
+1990    1.15     0.320         NaN   -0.830        NaN
+1991    1.09     1.087         NaN   -0.003        NaN
+1992    1.08     1.096         NaN    0.016        NaN
+1993    1.09     1.083         NaN   -0.007        NaN
+1994    1.06     0.323         NaN   -0.737        NaN
+1995    1.11     1.117         NaN    0.007        NaN
+1996    1.15     1.157         NaN    0.007        NaN
+1997    1.30     1.307         NaN    0.007        NaN
+1998    1.40     1.400         NaN    0.000        NaN
+1999    1.63     1.637         NaN    0.007        NaN
+2000    1.85     1.850         NaN    0.000        NaN
+2001    1.65     1.650         NaN    0.000        NaN
+2002    0.76     0.760         NaN    0.000        NaN
+2003    0.78     0.780         NaN    0.000        NaN
+2004    0.90     0.900         NaN    0.000        NaN
+2005    0.86     0.860         NaN    0.000        NaN
+2006    0.90     0.900         NaN    0.000        NaN
+2007    1.03     1.030         NaN    0.000        NaN
+2008    0.64     0.640         NaN    0.000        NaN
+2009    0.45     0.450         NaN    0.000        NaN
+2010    0.51     0.510         NaN    0.000        NaN
+2011    0.65     0.650         NaN    0.000        NaN
+2012    0.67     0.670         NaN    0.000        NaN
+2013    0.84     0.840         NaN    0.000        NaN
+2014    1.18     1.180         NaN    0.000        NaN
+2015    0.93     0.150        0.93   -0.780        0.0
+2016    0.99     0.200        0.99   -0.790        0.0
+2017    1.38     1.380        1.38    0.000        0.0
+2018    2.00     2.000        2.00    0.000        0.0
+2019    1.42     1.420        1.42    0.000        0.0
+2020    1.03     1.030        1.03    0.000        0.0
+2021    2.98     0.220        2.98   -2.760        0.0
+2022    1.07     1.070        1.07    0.000        0.0
+2023    1.30     1.300        1.30   -0.000       -0.0
+2024    2.50     2.500        2.50    0.000        0.0
+2025    1.85     1.850        1.85    0.000        0.0
+
+Yahoo misses the annual total of the issuer (> 0.02 $) in: [1990, 1994, 2015, 2016, 2021]
+CEFConnect matches the annual total in all years 2015-2025: True
+Example, year-end distribution 2021 (ex-date 2021-11-19): yfinance 0.07 $, CEFConnect 2.83 $, issuer annual total 2021 2.98 $; price on the ex-date -13.0%
+CHECK 3 for Yahoo: FAILED -> its adjusted close is NOT used.
+
+Rebuilt adjusted close with Yahoo amounts: max |difference in daily return| 1.63e-06 (rounding only, so the method is the same)
+
+==============================================================================
+CORRECTED EVENTS (second source)
+==============================================================================
+  Ex 1990-11-13: yfinance 0.0800 -> 0.9100 $   [Issuer annual total 1.15 - 0.2400; price on the ex-date -7.3%]
+  Ex 1994-11-15: yfinance 0.0833 -> 0.8200 $   [Issuer annual total 1.06 - 0.2400; price on the ex-date -5.1%]
+  Ex 2015-02-10: yfinance 0.0400 -> 0.0500 $   [CEFConnect]
+  Ex 2015-05-11: yfinance 0.0500 -> 0.0500 $   [CEFConnect]
+  Ex 2015-08-10: yfinance 0.0500 -> 0.0500 $   [CEFConnect]
+  Ex 2015-11-23: yfinance 0.0100 -> 0.7800 $   [CEFConnect]
+  Ex 2016-02-10: yfinance 0.0500 -> 0.0500 $   [CEFConnect]
+  Ex 2016-05-11: yfinance 0.0500 -> 0.0500 $   [CEFConnect]
+  Ex 2016-08-10: yfinance 0.0500 -> 0.0500 $   [CEFConnect]
+  Ex 2016-11-22: yfinance 0.0500 -> 0.8400 $   [CEFConnect]
+  Ex 2021-02-11: yfinance 0.0500 -> 0.0500 $   [CEFConnect]
+  Ex 2021-05-17: yfinance 0.0500 -> 0.0500 $   [CEFConnect]
+  Ex 2021-08-17: yfinance 0.0500 -> 0.0500 $   [CEFConnect]
+  Ex 2021-11-19: yfinance 0.0700 -> 2.8300 $   [CEFConnect]
+
+Corrected series vs. issuer 1990-2025: max |diff.| 0.016 $ -> CHECK 3 for the corrected series: PASSED
+Month by month vs. CEFConnect 2015-2026: 47 months with a distribution, max |diff.| 0.000 $, months off by more than 0.01: 0
+
+==============================================================================
+CHECK 2: data quality and gaps per decade
+==============================================================================
+decade  trading_days  weekdays  missing_vs_weekdays  missing_months  largest_gap_days  gaps_over_4_days  share_zero_return_days  years_with_missing_distribution
+ 1990s          2528      2610                0.031               0                 4                 0                   0.313                                2
+ 2000s          2515      2609                0.036               0                 7                 2                   0.045                                0
+ 2010s          2516      2608                0.035               0                 5                 1                   0.055                                2
+ 2020s          1653      1718                0.038               0                 4                 0                   0.026                                1
+Note: about 9 NYSE holidays a year explain about 3.5% missing weekdays. Many zero-return days before 2001 come from prices in eighths, not from gaps.
+
+CEFConnect prices (used in the backtest): months per decade / observations per month
+      count      mean  min
+date                      
+1990    120  3.733333    1
+2000    120  3.783333    1
+2010    120  3.758333    1
+2020     78  3.628205    1
+Ex-dates AFTER the last CEFConnect observation of the month: 0 []
+
+Months without a distribution: max |value| 2.22e-16 (rounding)
+
+==============================================================================
+RESULTS
+==============================================================================
+Yield per calendar year (sum of the months; 2026 only Jan-Oct):
+       yield_sum    usd  months  avg_close  usd_by_avg_price
+month                                                       
+1990      0.1178 1.1500      12    10.2639            0.1120
+1991      0.0838 1.0867      12    11.8194            0.0919
+1992      0.0834 1.0960      12    12.7014            0.0863
+1993      0.0819 1.0833      12    13.2986            0.0815
+1994      0.0912 1.0600      12    11.3472            0.0934
+1995      0.0921 1.1167      12    11.6806            0.0956
+1996      0.0895 1.1567      12    12.8681            0.0899
+1997      0.0840 1.3067      12    15.0972            0.0866
+1998      0.0830 1.4000      12    17.1528            0.0816
+1999      0.0835 1.6367      12    19.1771            0.0853
+2000      0.0706 1.8500      12    23.6649            0.0782
+2001      0.1055 1.6500      12    17.2258            0.0958
+2002      0.0651 0.7600      12    12.2958            0.0618
+2003      0.0645 0.7800      12    11.4792            0.0679
+2004      0.0689 0.9000      12    12.7392            0.0706
+2005      0.0668 0.8600      12    12.8900            0.0667
+2006      0.0657 0.9000      12    13.2958            0.0677
+2007      0.0696 1.0300      12    14.4142            0.0715
+2008      0.0681 0.6400      12    11.3117            0.0566
+2009      0.0483 0.4500      12     8.7317            0.0515
+2010      0.0502 0.5100      12     9.9650            0.0512
+2011      0.0627 0.6500      12    10.6150            0.0612
+2012      0.0625 0.6700      12    10.7942            0.0621
+2013      0.0668 0.8400      12    12.1575            0.0691
+2014      0.0842 1.1800      12    13.5192            0.0873
+2015      0.0679 0.9300      12    13.6217            0.0683
+2016      0.0776 0.9900      12    12.6542            0.0782
+2017      0.0913 1.3800      12    14.4467            0.0955
+2018      0.1361 2.0000      12    15.2217            0.1314
+2019      0.0903 1.4200      12    15.1808            0.0935
+2020      0.0666 1.0300      12    15.4108            0.0668
+2021      0.1381 2.9800      12    19.2850            0.1545
+2022      0.0692 1.0700      12    16.3750            0.0653
+2023      0.0822 1.3000      12    16.4650            0.0790
+2024      0.1177 2.5000      12    20.3683            0.1227
+2025      0.0882 1.8500      12    21.2883            0.0869
+2026      0.0616 1.4500      10    24.6136            0.0589
+
+Full years 1990-2025: mean 8.15%, Median 8.20%, Min 4.83% (2009), Max 13.81% (2021)
+Monthly values 1990-2025: mean 0.679%, Median 0.000% (median about 0, because 2/3 of the months have none)
+Earlier assumption: 7.00% a year = 0.583% every month
+
+Distribution by calendar month (1990-2025, share of the total):
+                   sum  mean_per_year  months_with_event   share
+calendar_month                                                  
+1               0.0229         0.0006                  1  0.0078
+2               0.1641         0.0046                 35  0.0559
+3               0.0000         0.0000                  0  0.0000
+4               0.0246         0.0007                  1  0.0084
+5               0.1610         0.0045                 35  0.0549
+6               0.0000         0.0000                  0  0.0000
+7               0.0211         0.0006                  1  0.0072
+8               0.1763         0.0049                 35  0.0601
+9               0.0000         0.0000                  0  0.0000
+10             -0.0000        -0.0000                  0 -0.0000
+11              2.3648         0.0657                 36  0.8058
+12              0.0000         0.0000                  0  0.0000
