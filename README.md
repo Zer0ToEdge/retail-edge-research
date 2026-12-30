@@ -14,8 +14,8 @@ otherwise. Costs are only included where stated.
 | Project | Result |
 |---|---|
 | [Uniswap liquidity](factsheets/uniswap.md) | Only useful as an add-on for tokens you already hold |
-| Closed-end fund discount (ADX) | Some timing value until about 2007, but buy and hold returned more |
-| Closed-end fund discounts, broad universe | Dropped: 2.3% a year after estimated costs, holding all funds made 7.0% |
+| Closed-end fund discount (ADX) | Some timing value until about 2007, no clear advantage since 2012 |
+| Closed-end fund discounts, broad universe | Dropped: 5.4% a year after estimated costs, holding all funds made 7.2% |
 | Private lender discounts (BDC) | Open: can't be told apart from noise |
 | Spin-offs | Dropped: slightly behind the S&P 500, with a larger drawdown |
 | DeFi micro-markets | Rejected: no reliable profit in paper trading, almost no capacity |
