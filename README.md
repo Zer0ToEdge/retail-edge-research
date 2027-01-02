@@ -13,7 +13,7 @@ otherwise. Costs are only included where stated.
 
 | Project | Result |
 |---|---|
-| [Uniswap liquidity](factsheets/uniswap.md) | Only useful as an add-on for tokens you already hold |
+| [Uniswap liquidity](factsheets/uniswap.md) | Not confirmed: beat holding in only 19 of 89 pools from March 2022 |
 | [Closed-end fund discount (ADX)](factsheets/adx.md) | Some timing value until about 2007, no clear advantage since 2012 |
 | [Closed-end fund discounts, broad universe](factsheets/cef_broad.md) | Dropped: 5.4% a year after estimated costs, holding all funds made 7.2% |
 | Private lender discounts (BDC) | Open: can't be told apart from noise |

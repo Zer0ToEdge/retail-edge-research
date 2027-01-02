@@ -40,7 +40,14 @@ Summary of the findings: [fact sheet](../../factsheets/uniswap.md).
 
 The results in `fee_check/`, `cross_section/` and `protocol_fee/` use DefiLlama's fees and are out of date. They are kept as intermediate results. `protocol_fee/results/msci_world.csv` is still used.
 
-`historical_pools/RULES.md` also fixes the rules for the next test, the 100 largest pools of March 2022.
+**The 100 largest pools of March 2022, the main test** (run in `historical_pools/`, after `check_1_download.py`)
+
+1. `pools_1_select.py`
+2. `pools_2_tokens.py`
+3. `pools_3_states.py`
+4. `pools_4_calculate.py`
+
+The rules are in `historical_pools/RULES.md`. Steps 1 to 3 read from free public nodes and can take a while.
 
 ## What cannot be fully reproduced
 

@@ -184,3 +184,59 @@ The more useful result, because it doesn't depend on how money left in the pool 
 ### 2027-01-02: what I know now
 
 The 17 pairs were recalculated with fees from the blockchain before the 100 pools. Providing liquidity was better in 15 of 17, by 21.9 points at the median. ETH/USDC made +12.0% in the main period. These numbers replace the ones at the top of this file.
+
+### 2027-01-02: details fixed in the script, before the first result
+
+Sections 1 to 6 leave some details open. They were fixed in `pools_2_tokens.py` and `pools_4_calculate.py` before the first result:
+
+- **Tokens printed:** the supply is at least ten times the lowest supply of the 30 days before. The fall in price is measured against the last day before the jump.
+- **Liquidity pulled:** the fall in price is measured against the day before the withdrawal.
+- **Selling looks blocked:** uses the exchange rate in the pool.
+- **Dead pools:** "not changed for 30 days" means identical reserves on the last 31 daily values.
+- **Worthless at the end:** a token that is itself on the list of dollar coins keeps its value.
+- **Rebase test:** measured over the 30 days, or since the pool was created, relative to the larger of the two balances.
+
+### 2027-01-02: token test corrected, before the first result
+
+The first version of `pools_2_tokens.py` measured the rebase rule wrongly. With a transfer fee, less arrives than was sent, and the script took this for a balance that changes by itself. That would have excluded tokens only because of their fee. Now everything that enters and leaves is checked against the pool's own events.
+
+- **Effect:** APOLLO/WETH is no longer excluded, MRI/WETH is. The number of excluded pools stays at 11.
+- **Rule:** unchanged. Only the measurement was corrected.
+
+### 2027-01-02: result
+
+**Excluded for rebase, 11 pools, not replaced:**
+
+| Pool | Address | Also has a transfer fee |
+|---|---|---|
+| SHINJA/WETH | `0x63b61e73d3fa1fb96d51ce457cabe89fffa7a1f1` | yes |
+| TERA/WETH | `0x2b788a7b1a0ee0da8cb1d2769825198d9c95d19d` | yes |
+| SAITAMA/WETH | `0x9cbfb60a09a9a33a10312da0f39977cbdb7fde23` | yes |
+| 10SET/WETH | `0x5f6fbe81171d0f52cc58d6a2ac6ee1a9e52d18d2` | yes |
+| ShibDoge/WETH | `0x3016a43b482d0480460f6625115bd372fe90c6bf` | yes |
+| BigSB/USDC | `0x149148acc3b06b8cc73af3a10e84189243a35925` | yes |
+| AMPL/WETH | `0xc5be99a02c6857f9eac67bbce58df5572498f40c` | no |
+| FEG/WETH | `0x854373387e41371ac6e307a1f29603c6fa10d872` | yes |
+| VOLT/WETH | `0xfe796ba940256e65048d1e6b52ec8755067c7145` | yes |
+| PEEPS/WETH | `0x6cbcd84abcfbb411426dc21a621fe9a68b985bf4` | yes |
+| MRI/WETH | `0xaae64809138f576b0b50f1d898dd99055327c2d3` | yes |
+
+**Main result, 89 pools**
+
+| | Result | Needed |
+|---|---|---|
+| Better than holding | 19 of 89 (21.3%) | more than 50% |
+| Median excess | −16.0 points | above 0 |
+| Basket, per year | −22.6% | more than 12.9% (MSCI World) |
+
+- **Liquidity beats holding: not confirmed.**
+- **Basket beats the MSCI World: no.** Strongest pool: TEMPLE/FRAX with +143%. Without it, the basket returned −24.0% per year.
+- **Dead pools:** 33 of 89. **Worthless tokens:** 39. Both: 19.
+- **A pool without trades:** "USD"/WETH had no swap in the 30 days before the start and couldn't be tested. It counts as better, although its difference to holding is practically zero.
+- All additional versions are in `results/versions.csv`. None of them would change the verdict.
+
+**Calculated afterwards, with hindsight. Not part of the rules:**
+
+- The exclusion hit almost only tokens with a transfer fee, 10 of 11, although section 2 says that such tokens should stay. They met the rebase rule because their balance also changes by itself. With all 100 pools, 20 of 100 were better than holding, with a median excess of −18.9 points.
+- 7 of the earlier 17 pairs are among the 89 pools. All 7 beat holding. Of the other 82, 12 did.
+- After the first run, the label of the best day was corrected by one day. No result changed.

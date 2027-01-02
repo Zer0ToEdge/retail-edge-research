@@ -1,0 +1,154 @@
+Selected 100, excluded for rebase 11, main result 89 pools
+
+MAIN RESULT
+version                              MAIN RESULT
+pools                                         89
+better                                        19
+share_better                            0.213483
+median_excess                          -0.159671
+basket                                  -0.67212
+basket_per_year                        -0.226231
+basket_hold                            -0.543312
+basket_hold_per_year                   -0.164954
+strongest                            TEMPLE/FRAX
+strongest_return                        1.433773
+basket_without_strongest_per_year      -0.239602
+hold_without_this_pool_per_year        -0.178928
+Largest drawdown of the basket: liquidity -71.9%, holding -66.3%
+MSCI World net: 12.92% per year
+
+VERDICT 1, liquidity beats holding: NOT CONFIRMED
+VERDICT 2, basket beats the MSCI World: NO
+
+ALL VERSIONS
+                                             0                                      1                                2                              3                                    4
+version                            MAIN RESULT  1 without suspected fraud (hindsight)  2 token worthless in dead pools  3 without transfer-fee tokens  4 without the best day of each pool
+pools                                       89                                     83                               89                             86                                   89
+better                                      19                                     19                               18                             18                                   19
+share_better                            0.2135                                 0.2289                           0.2022                         0.2093                               0.2135
+median_excess                          -0.1597                                -0.1198                          -0.1731                        -0.1509                              -0.1723
+basket                                 -0.6721                                -0.6565                          -0.7221                        -0.6744                              -0.6764
+basket_per_year                        -0.2262                                -0.2179                          -0.2551                        -0.2275                              -0.2286
+basket_hold                            -0.5433                                -0.5388                          -0.5966                        -0.5449                              -0.5433
+basket_hold_per_year                    -0.165                                -0.1631                          -0.1884                        -0.1656                               -0.165
+strongest                          TEMPLE/FRAX                            TEMPLE/FRAX                        PAXG/WETH                    TEMPLE/FRAX                          TEMPLE/FRAX
+strongest_return                        1.4338                                 1.4338                           0.3844                         1.4338                               1.4266
+basket_without_strongest_per_year      -0.2396                                -0.2316                           -0.263                        -0.2414                               -0.242
+hold_without_this_pool_per_year        -0.1789                                 -0.178                          -0.1933                        -0.1801                              -0.1789
+
+Dead pools: 33 of 89 (below $10,000: 32, no change for 30 days: 21); worthless tokens: 39; both: 19
+Transfer-fee tokens: 3, not testable: 1, suspected: 6, frozen below $100: 15
+dead pools: better than holding 4 of 33, median excess -0.1156, median return -0.9293, holding -0.6256
+living pools: better than holding 15 of 56, median excess -0.1618, median return -0.8486, holding -0.6874
+Days without a price for ETH or a dollar coin, filled: {'0x956f47f50a910163d8bf957cf5846d573e7f87ca': 5}
+
+FOR INFORMATION, not part of RULES.md
+                                version  pools  better  share_better  median_excess  basket_per_year  basket_hold_per_year
+         all 100, rebase pools included    100      20        0.2000        -0.1891          -0.1519                0.1420
+       without the Mirror and UST pools     76      17        0.2237        -0.1958          -0.1988               -0.1368
+          pools of the earlier 17 pairs      7       7        1.0000         0.1552          -0.0143               -0.0630
+                        all other pools     82      12        0.1463        -0.1891          -0.2565               -0.1758
+excess of less than 0.5 points left out     74      16        0.2162        -0.2119          -0.2042               -0.1376
+
+ALL POOLS
+ rank   symbol          base    tvl_start      tvl_end  return_lp  return_hold    excess    fees   best_day  fee_best_day  rebase  transfer_fee  tested  dead  worthless             suspected
+    1     WISE          WETH 2.391089e+08 1.059675e+08    -0.5568      -0.5381   -0.0187  0.0007 2023-04-12        0.0000   False         False    True False      False                      
+    2     USDC          WETH 1.995104e+08 1.748622e+07     0.1484      -0.2029    0.3513  0.4904 2024-08-05        0.0084   False         False    True False      False                      
+    3    TRIBE           FEI 1.876361e+08 7.073728e+05    -0.2305      -0.2238   -0.0067  0.0345 2022-12-13        0.0009   False         False    True False      False                      
+    4     USDT          WETH 1.671014e+08 1.466538e+07     0.1837      -0.2047    0.3884  0.5391 2024-08-05        0.0065   False         False    True False      False                      
+    5     TOKE          WETH 1.246318e+08 5.009845e+04    -0.9655      -0.7028   -0.2628  0.1899 2023-02-08        0.0029   False         False    True False       True                      
+    6      FXS          FRAX 1.054390e+08 7.641505e+04    -0.8439      -0.4980   -0.3458  0.3988 2025-10-10        0.0134   False         False    True False      False                      
+    7      DAI          USDC 8.593236e+07 1.090008e+06     0.0132       0.0021    0.0111  0.0111 2023-03-11        0.0006   False         False    True False      False                      
+    8       MC          WETH 5.900423e+07 7.379854e+04    -0.9290      -0.7007   -0.2283  0.2309 2024-02-15        0.0028   False         False    True False       True                      
+    9     USDT          USDC 4.737526e+07 3.333869e+06     0.1020       0.0010    0.1010  0.1009 2023-03-11        0.0067   False         False    True False      False                      
+   10      UNI          WETH 3.854100e+07 2.577069e+06    -0.3744      -0.4977    0.1233  0.2663 2025-10-10        0.0144   False         False    True False      False                      
+   11     WBTC          WETH 3.305173e+07 7.045778e+06     0.0085       0.0025    0.0060  0.1021 2022-08-01        0.0045   False         False    True False      False                      
+   12      FNK          USDT 2.997654e+07 6.891255e+03    -0.8661      -0.4914   -0.3747  0.0058 2024-03-16        0.0029   False         False    True  True      False                      
+   13     PAXG          WETH 2.990898e+07 1.313983e+07     0.3844       0.3251    0.0593  0.2535 2022-11-12        0.0150   False         False    True False      False                      
+   14      DAI          WETH 2.694204e+07 7.948527e+06     0.0405      -0.2037    0.2442  0.3515 2024-08-05        0.0095   False         False    True False      False                      
+   15      SYN          FRAX 2.649157e+07 0.000000e+00    -0.4479      -0.3524   -0.0955  0.0178 2022-05-11        0.0011   False         False    True  True      False                      
+   16      FOX          WETH 2.635208e+07 1.010129e+06    -0.8911      -0.6969   -0.1942  0.2351 2025-12-01        0.0060   False         False    True False      False                      
+   17     ELON          WETH 2.596338e+07 4.448391e+06    -0.8283      -0.6862   -0.1421  0.1993 2025-01-19        0.0071   False         False    True False      False                      
+   18   SHINJA          WETH 2.390381e+07 7.644148e+02    -0.9846      -0.7033   -0.2813  0.0245 2022-11-16        0.0034    True          True    True  True       True      liquidity pulled
+   19      XXi          WETH 2.344339e+07 4.125838e+02    -0.9968      -0.7035   -0.2934  0.0102 2025-08-06        0.0035   False         False    True  True       True selling looks blocked
+   20     WAXE          WETH 2.194513e+07 1.163441e+05    -0.9107      -0.6976   -0.2131  0.0699 2023-10-18        0.0021   False         False    True False      False                      
+   21    SUPER          WETH 2.126592e+07 1.946619e+06    -0.6172      -0.6443    0.0270  0.4443 2025-09-29        0.0066   False         False    True False      False                      
+   22      AMP          FRAX 2.050648e+07 0.000000e+00    -0.3943      -0.3175   -0.0768  0.0038 2022-06-13        0.0003   False         False    True  True      False                      
+   23    agEUR           FEI 1.947179e+07 2.107900e+01     0.0343       0.0276    0.0067  0.0069 2023-04-07        0.0008   False         False    True  True      False                      
+   24     TERA          WETH 1.776770e+07 1.005422e+03    12.2223     117.8570 -105.6347  0.1151 2023-03-06        0.0344    True          True    True  True      False                      
+   25      FLX          WETH 1.737210e+07 1.011924e+05    -0.9152      -0.6989   -0.2163  0.1536 2025-04-07        0.0032   False         False    True False       True                      
+   26     XMON          WETH 1.546657e+07 2.018320e+04    -0.8262      -0.7022   -0.1241  3.4189 2023-03-02        0.4415   False         False    True False       True                      
+   27      RLY          WETH 1.395379e+07 2.289828e+04    -0.9874      -0.7034   -0.2840  0.3825 2023-03-02        0.0221   False         False    True False       True                      
+   28      UFO          WETH 1.384371e+07 6.524086e+05    -0.9539      -0.7020   -0.2518  0.1106 2023-10-26        0.0033   False         False    True False       True                      
+   29  SAITAMA          WETH 1.289987e+07 3.493982e+03    -0.9165      -0.7032   -0.2133  3.3256 2022-06-07        0.4268    True          True    True  True       True      liquidity pulled
+   30    MOCHI          WETH 1.268968e+07 1.566577e+02    -0.8416      -0.6256   -0.2161  0.2666 2025-01-26        0.0148   False         False    True  True      False      liquidity pulled
+   31     BOND          USDC 1.257093e+07 3.100171e+04    -0.8932      -0.4975   -0.3957  0.7124 2023-10-14        0.0138   False         False    True False       True                      
+   32      BTT          WETH 1.243468e+07 2.036099e+05    -0.6725      -0.6354   -0.0371  0.1527 2023-12-06        0.0071   False         False    True False      False                      
+   33      USD          WETH 1.216521e+07 7.213996e+06    -0.4070      -0.4070    0.0000  0.0000 2026-04-06        0.0000   False         False   False  True      False                      
+   34     SAND          WETH 1.212847e+07 3.046990e+05    -0.8826      -0.6972   -0.1854  0.3584 2024-11-24        0.0063   False         False    True False      False                      
+   35    10SET          WETH 1.177660e+07 7.640244e+02    -0.9757      -0.7033   -0.2724  0.4373 2022-06-07        0.1093    True          True    True  True       True      liquidity pulled
+   36        ?          WETH 1.140821e+07 4.007301e+05    -0.9216      -0.6984   -0.2232  0.0121 2023-02-02        0.0024   False         False    True False      False                      
+   37    STARL          WETH 1.137196e+07 9.065912e+05    -0.9201      -0.7002   -0.2199  0.2696 2023-10-27        0.0099   False         False    True False       True                      
+   38     BEAN          WETH 1.114071e+07 8.810410e+01    -0.7424      -0.4095   -0.3329  2.2916 2022-04-17        1.6759   False         False    True  True       True      liquidity pulled
+   39     WILD          WETH 8.997349e+06 2.228857e+05    -0.8609      -0.6970   -0.1639  0.5839 2025-11-03        0.0645   False         False    True False      False                      
+   40      WOO          WETH 8.827765e+06 5.330285e+05    -0.8533      -0.6936   -0.1597  0.3532 2023-08-04        0.0030   False         False    True False      False                      
+   41 ShibDoge          WETH 8.585266e+06 1.185671e+06    -0.8640      -0.6885   -0.1755  0.0205 2022-03-28        0.0005    True          True    True False      False                      
+   42      RAI          WETH 8.441476e+06 1.779395e+05    -0.2889      -0.3560    0.0671  0.1077 2025-12-11        0.0021   False         False    True False      False                      
+   43     HIGH          WETH 8.282459e+06 6.031690e+04    -0.9269      -0.7016   -0.2253  0.5423 2026-04-18        0.0175   False         False    True False       True                      
+   44      ERN          WETH 8.101999e+06 1.613159e+04    -0.9454      -0.7023   -0.2431  0.4501 2025-09-19        0.0102   False         False    True False       True                      
+   45      PNK          WETH 7.929751e+06 1.139162e+04    -0.7458      -0.6578   -0.0879  0.0922 2026-05-15        0.0029   False         False    True False      False                      
+   46      MKR          WETH 7.818939e+06 1.091540e+06    -0.2225      -0.3777    0.1552  0.2509 2022-05-11        0.0083   False         False    True False      False                      
+   47    mAAPL UST (Shuttle) 7.806586e+06 3.126216e+02    -0.9982      -0.9972   -0.0010  0.0166 2022-12-29        0.0009   False         False    True  True       True                      
+   48   CHEDDA          WETH 7.726045e+06 1.538128e+05    -0.9728      -0.7029   -0.2699  0.0209 2023-05-09        0.0046   False          True    True False       True selling looks blocked
+   49      MIR UST (Shuttle) 7.328867e+06 1.716056e+04    -0.9964      -0.9967    0.0003  0.2443 2022-05-13        0.0094   False         False    True False       True                      
+   50    mTSLA UST (Shuttle) 7.314214e+06 2.517127e+03    -0.9954      -0.9955    0.0001  0.0251 2022-05-14        0.0042   False         False    True  True       True                      
+   51    BigSB          USDC 7.049570e+06 3.754802e+05    -0.2826      -0.2940    0.0114  0.1186 2026-01-10        0.0075    True          True    True False      False                      
+   52    mAMZN UST (Shuttle) 7.027674e+06 8.535934e+02    -0.9986      -0.9974   -0.0013  0.0155 2022-05-09        0.0010   False         False    True  True       True                      
+   53     X2Y2          WETH 6.950801e+06 4.481132e+05    -0.9355      -0.7015   -0.2340  0.3392 2023-02-14        0.0054   False         False    True False       True                      
+   54      DAI          USDT 6.789942e+06 3.439075e+04     0.0763       0.0028    0.0735  0.0733 2023-03-12        0.0041   False         False    True False      False                      
+   55     AMPL          WETH 6.708726e+06 5.227664e+05    -0.7769      -0.1283   -0.6486 -0.7299 2024-03-19        0.0369    True         False    True False      False                      
+   56     LINK          WETH 6.637840e+06 9.978219e+05    -0.2720      -0.4455    0.1735  0.3161 2025-10-10        0.0089   False         False    True False      False                      
+   57     mSLV UST (Shuttle) 6.535469e+06 8.344278e+02    -0.9980      -0.9972   -0.0009  0.0208 2023-11-26        0.0035   False         False    True  True       True                      
+   58     KUMA          WETH 6.327118e+06 4.585607e+05    -0.9185      -0.6986   -0.2199  0.0658 2022-03-30        0.0032   False         False    True False       True                      
+   59     mQQQ UST (Shuttle) 6.311886e+06 2.352054e+02    -0.9993      -0.9975   -0.0018  0.0222 2022-12-26        0.0040   False         False    True  True       True                      
+   60     UNIX          USDC 6.169511e+06 1.779867e+03    -0.9760      -0.4993   -0.4767  0.1848 2023-12-03        0.0090   False         False    True  True       True                      
+   61      QOM          WETH 6.117003e+06 5.320738e+05    -0.9100      -0.6992   -0.2108  0.2603 2022-04-03        0.0057   False         False    True False       True                      
+   62      RAD          USDC 6.069714e+06 1.797596e+06    -0.7038      -0.4798   -0.2240  0.4913 2022-07-27        0.0070   False         False    True False      False                      
+   63    AUDIO          WETH 6.069004e+06 4.692039e+05    -0.8905      -0.6976   -0.1928  0.3132 2026-04-17        0.0058   False         False    True False      False                      
+   64    FLOKI          WETH 6.026418e+06 5.789403e+06    -0.1842      -0.4037    0.2195  0.3681 2023-05-05        0.0068   False          True    True False      False                      
+   65     POLS          WETH 5.967290e+06 1.101016e+05    -0.7945      -0.6847   -0.1098  0.3753 2026-05-13        0.0120   False         False    True False      False                      
+   66    MINDS          WETH 5.898988e+06 3.977240e+04    -0.9562      -0.7020   -0.2542  0.0466 2023-04-14        0.0098   False         False    True False       True                      
+   67   mGOOGL UST (Shuttle) 5.832254e+06 7.063475e+02    -0.9983      -0.9972   -0.0010  0.0170 2022-06-29        0.0009   False         False    True  True       True                      
+   68    mTWTR UST (Shuttle) 5.794283e+06 1.276054e+03    -0.9979      -0.9971   -0.0008  0.0184 2023-06-13        0.0009   False         False    True  True       True                      
+   69      UST          USDT 5.734024e+06 1.112177e+02    -0.8468      -0.4911   -0.3556  0.1468 2022-05-13        0.0120   False         False    True  True      False      liquidity pulled
+   70     PERP          WETH 5.681892e+06 2.207042e+02    -0.9343      -0.7016   -0.2327  0.3781 2026-01-24        0.0300   False         False    True  True       True                      
+   71    mBABA UST (Shuttle) 5.640785e+06 2.739358e+03    -0.9968      -0.9966   -0.0003  0.0199 2022-05-26        0.0038   False         False    True  True       True                      
+   72    VADER          WETH 5.517272e+06 9.928300e+00    -0.8823      -0.3852   -0.4971  0.2631 2022-12-29        0.0272   False         False    True  True       True                      
+   73      FEG          WETH 5.437480e+06 4.289703e+02    -0.9126      -0.7017   -0.2109  0.8695 2023-02-23        0.0331    True          True    True  True       True                      
+   74    mMSFT UST (Shuttle) 5.393182e+06 2.194935e+03    -0.9976      -0.9970   -0.0006  0.0151 2022-12-27        0.0016   False         False    True  True       True                      
+   75       DG          USDC 5.342079e+06 3.344124e+06    -0.5014      -0.3834   -0.1180  0.0342 2024-12-08        0.0007   False         False    True False      False                      
+   76   STRONG          WETH 5.308062e+06 2.134849e+05    -0.9369      -0.7009   -0.2360  0.1346 2022-04-05        0.0067   False         False    True False       True                      
+   77     VOLT          WETH 5.259903e+06 3.177409e+05    -0.9318      -0.6997   -0.2321  0.0195 2022-04-16        0.0054    True          True    True False       True                      
+   78     PAXG          USDP 5.185232e+06 0.000000e+00    -0.0108      -0.0227    0.0119  0.0125 2022-11-12        0.0039   False         False    True  True      False                      
+   79    PEEPS          WETH 5.177843e+06 2.509781e+03     4.0941      13.9520   -9.8578  0.2219 2023-03-24        0.0352    True          True    True  True      False      liquidity pulled
+   80     RACA          USDT 5.128268e+06 1.728832e+02    -0.7624      -0.4886   -0.2738  0.5985 2024-11-30        0.0106   False         False    True  True      False                      
+   81       IQ          FRAX 5.047714e+06 3.819340e+03    -0.7028      -0.4708   -0.2320  0.1529 2024-02-23        0.0061   False         False    True  True      False                      
+   82     mUSO UST (Shuttle) 4.994279e+06 4.243007e+03    -0.9968      -0.9965   -0.0003  0.0157 2022-05-13        0.0032   False         False    True  True       True                      
+   83    WHALE          WETH 4.948691e+06 2.621502e+05    -0.8617      -0.6886   -0.1731  0.0408 2022-09-20        0.0032   False         False    True False      False                      
+   84    SHUEY          WETH 4.935866e+06 0.000000e+00    -0.9523      -0.6687   -0.2836  0.0184 2022-04-16        0.0018   False         False    True  True       True                      
+   85       DG          WETH 4.920393e+06 0.000000e+00    -0.6102      -0.4129   -0.1973  0.1412 2023-10-06        0.0022   False         False    True  True      False                      
+   86      FOX           FEI 4.838570e+06 0.000000e+00    -0.4811      -0.3655   -0.1156  0.0070 2022-04-11        0.0007   False         False    True  True      False                      
+   87     VEMP          WETH 4.785364e+06 9.019800e+01    -0.9909      -0.6754   -0.3155  0.3815 2023-10-24        0.0118   False         False    True  True       True                      
+   88      CDS          WETH 4.770817e+06 1.569951e+05    -0.9221      -0.6984   -0.2237  0.0036 2025-10-27        0.0014   False         False    True False      False                      
+   89   TEMPLE          FRAX 4.743881e+06 1.630000e-02     1.4338       2.2999   -0.8661  0.0282 2024-11-12        0.0030   False         False    True  True      False                      
+   90      LON          WETH 4.735511e+06 1.402411e+06    -0.6559      -0.6157   -0.0402  0.0665 2022-06-13        0.0008   False         False    True False      False                      
+   91      AMP          WETH 4.655536e+06 3.680309e+04    -0.8157      -0.6959   -0.1198  0.9450 2024-03-12        0.0164   False         False    True False      False                      
+   92     SWFL          WETH 4.522478e+06 2.576712e+06    -0.4302      -0.4298   -0.0004  0.0001 2022-07-29        0.0000   False         False    True False      False                      
+   93      FLX          USDC 4.452902e+06 1.618157e+04    -0.8943      -0.4948   -0.3995  0.0904 2022-04-05        0.0020   False         False    True False       True                      
+   94      PKF          WETH 4.416439e+06 5.830709e+04    -0.9495      -0.7016   -0.2479  0.0555 2024-11-14        0.0019   False         False    True False       True                      
+   95    mNFLX UST (Shuttle) 4.415823e+06 2.232952e+03    -0.9977      -0.9970   -0.0007  0.0163 2022-05-14        0.0026   False         False    True  True       True                      
+   96      RBC          WETH 4.321133e+06 1.825565e+03    -0.9293      -0.7012   -0.2281  0.3575 2022-12-13        0.0636   False         False    True  True       True      liquidity pulled
+   97      XFI          WETH 4.253291e+06 2.419454e+06    -0.4299      -0.4296   -0.0003  0.0002 2022-11-14        0.0001   False         False    True False      False                      
+   98      MRI          WETH 4.193059e+06 1.675515e+04    -0.9985      -0.7034   -0.2951 -0.8793 2023-02-07        0.0155    True          True    True False       True                      
+   99   APOLLO          WETH 4.188656e+06 1.764370e+01    -0.6645      -0.3892   -0.2753  0.0704 2024-03-18        0.0052   False          True    True  True      False                      
+  100     PUSH          WETH 4.099683e+06 1.393813e+04    -0.9337      -0.7011   -0.2326  0.2345 2024-07-22        0.0056   False         False    True False       True                      
