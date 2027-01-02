@@ -7,6 +7,7 @@ Summary of the findings: [fact sheet](../../factsheets/uniswap.md).
 | Data | Source | Script |
 |---|---|---|
 | Fee rate (`apyBase`) and pool size per day | `https://yields.llama.fi/pools` and `https://yields.llama.fi/chart/<pool_id>` | `defillama_*.py`, `cross_section/block1_pool_selection.py` |
+| Pool reserves and shares per day, single swaps | Ethereum blockchain, free public archive nodes, no key needed | `historical_pools/chain.py`, `check_1_download.py` |
 | Prices | `data.binance.vision` | `download_eth_history.py`, `cross_section/block1_pool_selection.py` |
 
 ## Order
@@ -27,10 +28,19 @@ Summary of the findings: [fact sheet](../../factsheets/uniswap.md).
 
 **Protocol fee and MSCI World** (run in `protocol_fee/`, after the steps above)
 
-1. `recalculate_protocol_fee.py` produces the final numbers, with the v2 protocol fee since 2025-12-27
+1. `recalculate_protocol_fee.py` adds the v2 protocol fee since 2025-12-27
 2. `msci_world_comparison.py`
 
-The results in `fee_check/` and `cross_section/` do not include the protocol fee. They are kept as intermediate results.
+**Fees from the blockchain** (run in the folder named, after the steps above)
+
+1. `historical_pools/check_1_download.py`
+2. `historical_pools/check_2_compare.py` with `A`, then `B` and `C` with the folder `cross_section/data/pool_history`
+3. `historical_pools/check_3_explain.py` and `check_4_random_days.py`
+4. `onchain_fees/recalculate_onchain_fees.py` produces the **final numbers**
+
+The results in `fee_check/`, `cross_section/` and `protocol_fee/` use DefiLlama's fees and are out of date. They are kept as intermediate results. `protocol_fee/results/msci_world.csv` is still used.
+
+`historical_pools/RULES.md` also fixes the rules for the next test, the 100 largest pools of March 2022.
 
 ## What cannot be fully reproduced
 
@@ -41,4 +51,4 @@ The results in `fee_check/` and `cross_section/` do not include the protocol fee
 
 ## Changes from the original scripts
 
-Comments, output, file names and column names were translated from German. The calculations are unchanged. The scripts in `protocol_fee/` are new.
+Comments, output, file names and column names were translated from German. The calculations are unchanged. The scripts in `protocol_fee/`, `historical_pools/` and `onchain_fees/` are new.

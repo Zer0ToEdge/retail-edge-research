@@ -142,4 +142,45 @@ The pool addresses of the 17 pairs come from the token addresses and the Uniswap
 
 ## Changes after publication
 
-None.
+None until 2027-01-01.
+
+### 2027-01-02: result of the check in section 7
+
+The 100 pools have not been calculated.
+
+- **Check A passed:** all 15 random days within 2%, largest difference 1.6%.
+- **Check B failed:** the median difference to DefiLlama is 7.8%, the limit was 5%. Five pairs are above the limit of 15%: AAVE/WETH (−57.0%), COMP/WETH (−56.8%), MATIC/WETH (−23.0%), USDC/USDT (+21.0%) and WBTC/USDC (+16.0%).
+- **Swap count of the days with the largest differences:** 34 of 51 days within 2%. On the other 17 days, the formula shows more than the 0.30% fee. Strictly by section 7, the test had to stop here, and it did.
+
+**Explanation**
+
+1. DefiLlama has outliers and gaps. On normal days both sources agree: the median daily ratio is between 0.99 and 1.00 for every pair. On 2023-03-08, DefiLlama shows a fee of 142% for COMP/WETH in one day. The 10 swaps of that day add up to 0.013%.
+2. Some traders take out less than the pool allows. The rest stays in the pool and belongs to the liquidity providers. I call it **money left in the pool**.
+
+**Breakdown test, added afterwards:** each change of the reserves on the 17 days was split into the 0.30% fee and money left in the pool. Together they match the formula on all 17 days. This test was written after the differences were known, so it isn't independent evidence.
+
+### 2027-01-02: additional test, fixed before it was run
+
+**Reason:** the breakdown test was written afterwards and only covers unusual days.
+
+- **60 new random days:** 15 each for AAVE/WETH, COMP/WETH and WETH/CRV. The other 15 come from the other 14 pairs, one for each pair and one more from a randomly chosen pair.
+- **Random seed:** 20270102. Only days within the known periods and before the protocol fee, as in check A.
+- **Not allowed:** days that were already counted. A day without any swap can't be tested and is replaced by the next random day.
+- **A day matches** if the 0.30% fee plus the money left in the pool differs from the formula by at most 2% of the formula.
+- **Passed** if at least 57 of 60 days match. Otherwise the work stops and the result is reported.
+- **What this test can't show:** money left in the pool is measured as what remains of a swap after the fee. The test therefore shows that nothing outside of swaps distorts the formula and that the data is complete. It doesn't show why traders leave money behind.
+
+### 2027-01-02: clarification and one more version
+
+- **"Fees" in this file include money left in the pool.** The formula in section 3 always counted it. The calculation doesn't change.
+- **New additional version 4, without the best day:** for each pool, the day with the highest fees counts as a day without fees. Reason: for COMP/WETH and WETH/CRV, one day made up more than a quarter of all fees. Like all additional versions, it doesn't change the verdict.
+
+### 2027-01-02: result of the additional test
+
+**Passed:** 60 of 60 days match, 57 were needed. The differences are only rounding.
+
+The more useful result, because it doesn't depend on how money left in the pool is measured: on all 60 random days, the 0.30% fee alone already matches the formula within 2%. Money left in the pool made up 0.06% of the fees on these days. It matters only on rare, extreme days.
+
+### 2027-01-02: what I know now
+
+The 17 pairs were recalculated with fees from the blockchain before the 100 pools. Providing liquidity was better in 15 of 17, by 21.9 points at the median. ETH/USDC made +12.0% in the main period. These numbers replace the ones at the top of this file.

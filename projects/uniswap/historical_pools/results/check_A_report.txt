@@ -1,0 +1,18 @@
+States: 28193 rows, 1681 days. Seconds between block and midnight: 1 to 70
+USDC/WETH 2025-05-21 3039 swaps: 0.042815% formula 0.042851%
+USDC/WETH 2025-06-09 2794 swaps: 0.020936% formula 0.020939%
+USDC/WETH 2025-07-13 1679 swaps: 0.010954% formula 0.010956%
+USDC/WETH 2025-07-16 2038 swaps: 0.028058% formula 0.028071%
+USDC/WETH 2025-11-20 1180 swaps: 0.042946% formula 0.042986%
+COMP/WETH 2022-04-11 14 swaps: 0.087677% formula 0.087709%
+COMP/WETH 2023-08-14 16 swaps: 0.013506% formula 0.013506%
+COMP/WETH 2024-12-13 8 swaps: 0.003744% formula 0.003748%
+COMP/WETH 2025-03-30 19 swaps: 0.002868% formula 0.002868%
+COMP/WETH 2025-11-28 601 swaps: 0.083727% formula 0.085060%
+SHIB/WETH 2022-11-13 378 swaps: 0.033825% formula 0.033828%
+SHIB/WETH 2023-07-14 211 swaps: 0.052646% formula 0.052647%
+SHIB/WETH 2023-09-06 1215 swaps: 0.133262% formula 0.133270%
+SHIB/WETH 2024-03-20 335 swaps: 0.057826% formula 0.057845%
+SHIB/WETH 2025-09-14 205 swaps: 0.008384% formula 0.008392%
+
+CHECK A: 15 of 15 days within 2%, largest difference 1.592% -> PASSED

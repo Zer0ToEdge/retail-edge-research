@@ -1,0 +1,4 @@
+Days: 60, matching within 2%: 60, needed: 57 -> PASSED
+Largest difference: 0.0000%
+Days on which money left in the pool is more than 2% of the formula: 0
+Money left in the pool, share of all fees on these days: 0.06%

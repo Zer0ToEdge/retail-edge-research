@@ -1,0 +1,61 @@
+
+ETH/USDC, 2022-03-27 to 2026-07-31
+                    position  total_return  return_per_year  max_drawdown
+         LP, old (DefiLlama)        0.1001           0.0222       -0.4451
+LP, fees from the blockchain        0.1202           0.0265       -0.4455
+    LP, without the best day        0.1109           0.0245           NaN
+             LP, typical fee       -0.0120              NaN           NaN
+                  Hold 50/50       -0.2174          -0.0549       -0.4016
+Best day 2024-08-05: 0.843%
+
+17 PAIRS
+       pair      start        end  return_lp  return_hold  excess  excess_without_best_day  excess_typical_fee  per_year_lp  per_year_hold  maxdd_lp  maxdd_hold
+  AAVE/WETH 2022-03-27 2026-10-31    -0.0275      -0.2621  0.2345                   0.2272              0.1060      -0.0061        -0.0640   -0.7575     -0.7653
+  COMP/WETH 2022-03-27 2026-10-31    -0.3968      -0.5764  0.1795                   0.0382             -0.0313      -0.1041        -0.1704   -0.7775     -0.7818
+  LINK/WETH 2022-03-27 2026-10-31    -0.0892      -0.3119  0.2227                   0.2146              0.1086      -0.0201        -0.0781   -0.6968     -0.7041
+ MATIC/WETH 2022-03-27 2024-09-10    -0.4812      -0.5257  0.0445                   0.0378             -0.0165      -0.2343        -0.2617   -0.7521     -0.7549
+   MKR/WETH 2022-03-27 2025-09-15     0.3307       0.1268  0.2039                   0.1930              0.0983       0.0858         0.0350   -0.7172     -0.7288
+  PEPE/WETH 2023-05-05 2026-10-31     1.2569       0.2361  1.0208                   0.9520              0.3410       0.2626         0.0626   -0.7947     -0.8446
+   QNT/WETH 2022-03-27 2026-10-31     0.8998       0.0184  0.8813                   0.8204              0.2983       0.1498         0.0040   -0.6755     -0.6900
+  RNDR/WETH 2022-03-27 2024-07-22     1.9201       0.7781  1.1420                   1.1188              0.6025       0.5866         0.2813   -0.8174     -0.8069
+  SHIB/WETH 2022-03-27 2026-10-31    -0.3250      -0.5665  0.2414                   0.2322              0.0287      -0.0820        -0.1662   -0.7609     -0.7497
+   UNI/WETH 2022-03-27 2026-10-31    -0.1543      -0.3465  0.1922                   0.1802              0.0958      -0.0358        -0.0884   -0.7532     -0.7566
+  USDC/USDT 2023-03-11 2026-10-31     0.0934       0.0219  0.0715                   0.0603              0.0224       0.0248         0.0060   -0.0010     -0.0019
+  USDC/WETH 2023-03-11 2026-10-31     0.6905       0.2881  0.4024                   0.3882              0.2610       0.1551         0.0720   -0.4006     -0.5125
+WBTC/BADGER 2023-04-28 2025-04-16    -0.0422       0.5660 -0.6082                  -0.6108             -0.6449      -0.0217         0.2559   -0.6724     -0.5204
+  WBTC/USDC 2023-04-28 2026-10-31     0.8357       0.8188  0.0169                  -0.0025             -0.1106       0.1889         0.1858   -0.3024     -0.4286
+  WBTC/WETH 2023-04-28 2026-10-31     0.9017       0.9142 -0.0125                  -0.0181             -0.0689       0.2010         0.2032   -0.5990     -0.5797
+   WETH/CRV 2022-03-27 2026-10-31    -0.3844      -0.6036  0.2191                   0.0565             -0.0579      -0.1002        -0.1823   -0.7487     -0.7609
+  WETH/USDT 2022-03-27 2026-10-31     0.2862      -0.1578  0.4440                   0.4357              0.2904       0.0563        -0.0367   -0.4443     -0.4016
+       pair  fees_old   fees  fees_needed   best_day  fee_best_day  share_best_day  share_top2pct_days
+  AAVE/WETH    0.8139 0.3213       0.0026 2025-10-10        0.0076          0.0271              0.2621
+  COMP/WETH    2.8623 0.8066       0.2689 2025-10-10        0.3060          0.4514              0.5761
+  LINK/WETH    0.3200 0.3237       0.0000 2025-10-10        0.0089          0.0316              0.2258
+ MATIC/WETH    0.4160 0.2880       0.1776 2022-11-12        0.0130          0.0510              0.2368
+   MKR/WETH    0.2047 0.2102       0.0247 2022-05-11        0.0083          0.0432              0.1790
+  PEPE/WETH    1.1090 0.8324       0.0036 2023-05-06        0.0315          0.0511              0.3356
+   QNT/WETH    0.8173 0.9746       0.0585 2023-04-14        0.0331          0.0479              0.2789
+  RNDR/WETH    0.8017 0.8033       0.0980 2022-11-02        0.0080          0.0135              0.1306
+  SHIB/WETH    1.1318 0.9090       0.2262 2026-09-29        0.0139          0.0213              0.2286
+   UNI/WETH    0.2555 0.2955       0.0011 2025-10-10        0.0144          0.0553              0.2333
+  USDC/USDT    0.0559 0.0702       0.0002 2026-10-29        0.0104          0.1519              0.2934
+  USDC/WETH    0.3149 0.3366       0.0185 2024-08-05        0.0084          0.0289              0.1546
+WBTC/BADGER    0.0796 0.0820       0.7691 2023-11-09        0.0027          0.0346              0.2339
+  WBTC/USDC    0.0328 0.1296       0.1192 2024-03-11        0.0107          0.0873              0.3973
+  WBTC/WETH    0.0748 0.0725       0.0796 2025-02-03        0.0030          0.0422              0.2063
+   WETH/CRV    1.3347 1.2595       0.4552 2023-07-30        0.3591          0.3764              0.5578
+  WETH/USDT    0.5251 0.5547       0.0180 2024-08-05        0.0065          0.0146              0.1498
+
+With all days: median excess +0.2191, better than holding 15 of 17, not: WBTC/BADGER, WBTC/WETH
+Without the best day: median excess +0.1930, better than holding 14 of 17, not: WBTC/BADGER, WBTC/USDC, WBTC/WETH
+Typical fee: median excess +0.0958, better than holding 11 of 17, not: COMP/WETH, MATIC/WETH, WBTC/BADGER, WBTC/USDC, WBTC/WETH, WETH/CRV
+Old, DefiLlama: median excess +0.2413, better than holding 14 of 17, not: WBTC/BADGER, WBTC/USDC, WBTC/WETH
+Old, DefiLlama, typical fee: median excess +0.0948, better than holding 11 of 17, not: COMP/WETH, MATIC/WETH, WBTC/BADGER, WBTC/USDC, WBTC/WETH, WETH/CRV
+Fees did not offset the divergence loss: 2 of 17 (WBTC/BADGER, WBTC/WETH)
+Largest share of the strongest 2% of days: COMP/WETH 0.5761
+Drawdown of more than 65%: 12 of 17 pairs, from -0.672 to -0.817
+
+ALTERNATIVE START
+     pair      start        end  return_lp  return_hold  excess  excess_without_best_day  per_year_lp
+USDC/USDT 2023-04-01 2026-10-31     0.0655       0.0008  0.0647                   0.0538       0.0179
+USDC/WETH 2023-04-01 2026-10-31     0.4818       0.1202  0.3616                   0.3492       0.1160
